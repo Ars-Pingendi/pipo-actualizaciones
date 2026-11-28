@@ -21,5 +21,23 @@
     "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/windows-v1.7.0/PipoMusicPlayer-Setup-1.7.0.exe",
     "sha256": "79bf5f7482ebe6a22c8b3a9456c1e33439e634cef9d4ce1805a82a803672d09f",
     "tamano": 166449228
+  },
+  "mac": {
+    "version": "1.7.0",
+    "notas": [
+      "Pipo ahora te avisa cuando hay una versión nueva y la instala por ti, sin perder nada.",
+      "Activación con clave: YouTube y las descargas se activan en Ajustes › Activación."
+    ],
+    "minimo": "0.0.0",
+    "arm64": {
+      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/macos-v1.7.0/PipoMusicPlayer-Mac-arm64-1.7.0.dmg",
+      "sha256": "86e85d1b506af743aeae614b2afdab734fbdf47d6c2cec3365a20d91f98d7a87",
+      "tamano": 164912096
+    },
+    "x64": {
+      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/macos-v1.7.0/PipoMusicPlayer-Mac-x64-1.7.0.dmg",
+      "sha256": "0cd59660b6509e8cec4c0025bc527635fc3358aab6a36dcc92b8366b81b54b2f",
+      "tamano": 176019555
+    }
   }
 }
