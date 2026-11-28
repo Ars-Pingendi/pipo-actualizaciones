@@ -45,5 +45,27 @@
       "sha256": "0cd59660b6509e8cec4c0025bc527635fc3358aab6a36dcc92b8366b81b54b2f",
       "tamano": 176019555
     }
+  },
+  "linux": {
+    "version": "1.9.0",
+    "notas": [
+      "Nuevo: Pipo para Linux (Ubuntu, Debian, Mint y más), con las mismas funciones.",
+      "Nuevo: Karaoke. Canta sobre videos de karaoke de YouTube y el micrófono califica tu voz, con marcador de la noche y récords.",
+      "Más música: busca y escucha en SoundCloud, Bandcamp, Dailymotion, Internet Archive y Jamendo (vista YouTube › fuente).",
+      "Listas y álbumes de SoundCloud, Bandcamp, Jamendo e Internet Archive: ábrelos, escúchalos y descárgalos completos.",
+      "Videos de Dailymotion dentro de la app.",
+      "SoundCloud solo muestra las canciones que se pueden escuchar completas."
+    ],
+    "minimo": "0.0.0",
+    "appimage": {
+      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.9.0/PipoMusicPlayer-Linux-1.9.0.AppImage",
+      "sha256": "abbbf5451ef7415d062cfd6043a02ef08ff8e31efd54c95e82c69f647d57a66c",
+      "tamano": 158558381
+    },
+    "deb": {
+      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.9.0/PipoMusicPlayer-Linux-1.9.0.deb",
+      "sha256": "2a79fdd2e94507712b45a51322a999df1edb7e68acc7d2084bc8ef534e4342dc",
+      "tamano": 159916956
+    }
   }
 }
