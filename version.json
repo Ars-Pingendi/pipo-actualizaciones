@@ -15,15 +15,18 @@
     "tamano": 16871624
   },
   "windows": {
-    "version": "1.7.0",
+    "version": "1.8.1",
     "notas": [
-      "Pipo ahora te avisa cuando hay una versión nueva y la instala por ti, sin perder nada.",
-      "Activación con clave: YouTube y las descargas se activan en Ajustes › Activación."
+      "Nuevo: Karaoke. Canta sobre videos de karaoke de YouTube y el micrófono califica tu voz, con marcador de la noche y récords.",
+      "Más música: busca y escucha en SoundCloud, Bandcamp, Dailymotion, Internet Archive y Jamendo (vista YouTube › fuente).",
+      "Listas y álbumes de SoundCloud, Bandcamp, Jamendo e Internet Archive: ábrelos, escúchalos y descárgalos completos.",
+      "Videos de Dailymotion dentro de la app.",
+      "SoundCloud solo muestra las canciones que se pueden escuchar completas."
     ],
     "minimo": "0.0.0",
-    "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/windows-v1.7.0/PipoMusicPlayer-Setup-1.7.0.exe",
-    "sha256": "79bf5f7482ebe6a22c8b3a9456c1e33439e634cef9d4ce1805a82a803672d09f",
-    "tamano": 166449228
+    "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/windows-v1.8.1/PipoMusicPlayer-Setup-1.8.1.exe",
+    "sha256": "196d9c8d28434b530d26d0b5a1130ef0909aaa209993536bd6df29796f0548c7",
+    "tamano": 166460519
   },
   "mac": {
     "version": "1.7.0",
