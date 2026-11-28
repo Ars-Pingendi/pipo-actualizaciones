@@ -14,7 +14,24 @@ versión nueva.
 
 Desde la versión 1.19.0, Pipo te avisa solo cuando hay una actualización (también en **Ajustes › Buscar actualizaciones**).
 
+## Windows 10 y 11
+
+**[Descargar Pipo para Windows 1.7.0](https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/windows-v1.7.0/PipoMusicPlayer-Setup-1.7.0.exe)**
+— si Windows SmartScreen avisa: «Más información» › «Ejecutar de todas formas».
+
+## Mac
+
+**[Mac con chip Apple (M1, M2…)](https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/macos-v1.7.0/PipoMusicPlayer-Mac-arm64-1.7.0.dmg)**
+· **[Mac con Intel](https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/macos-v1.7.0/PipoMusicPlayer-Mac-x64-1.7.0.dmg)**
+— abre el DMG y arrastra Pipo a Aplicaciones.
+
+Desde Windows y Mac 1.7.0, Pipo también avisa solo cuando hay una versión nueva. Todas las versiones están en
+[Releases](https://github.com/Ars-Pingendi/pipo-actualizaciones/releases).
+
 ## Cómo se publica una versión (para quien mantiene Pipo)
+
+**Windows y Mac** se publican solos: el flujo de publicación del repositorio privado sube los instaladores a una
+Release de aquí y actualiza `version.json`. **Android**:
 
 1. Copiar el APK nuevo a `android/PipoMusicPlayer-<versión>.apk` (firmado con la misma llave de siempre).
 2. En `version.json`: `version`, `codigo` (el versionCode), `apk`, `sha256` y `tamano` del archivo y `notas`.
