@@ -1,15 +1,18 @@
 {
   "android": {
-    "version": "1.19.1",
-    "codigo": 33,
+    "version": "1.20.1",
+    "codigo": 35,
     "minimo": 0,
     "notas": [
-      "Al terminar una actualización, Pipo te confirma la versión nueva.",
-      "Las próximas versiones llegarán solas: Pipo te avisa y las instala encima, sin perder nada."
+      "Más música: en la pestaña YouTube elige la fuente: SoundCloud, Bandcamp, Dailymotion, Internet Archive o Jamendo.",
+      "Listas y álbumes de SoundCloud, Bandcamp, Jamendo e Internet Archive: ábrelos, escúchalos y descárgalos completos.",
+      "Videos de Dailymotion dentro de la app.",
+      "Nueva pestaña Karaoke en la pantalla principal.",
+      "SoundCloud solo muestra las canciones que se pueden escuchar completas."
     ],
-    "apk": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/android-v1.19.1/PipoMusicPlayer-1.19.1.apk",
-    "sha256": "0232663efd4709225d1b8be80b8c91b3967e69950dbb913b48d788f0eb3dd42b",
-    "tamano": 16773316
+    "apk": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/android-v1.20.1/PipoMusicPlayer-1.20.1.apk",
+    "sha256": "531f05fef15f462b2b756b80a99b3ed95fa3e3dc39f2d96fc4c47eecaf821f9f",
+    "tamano": 16871624
   },
   "windows": {
     "version": "1.7.0",
