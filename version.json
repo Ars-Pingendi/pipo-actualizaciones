@@ -29,21 +29,25 @@
     "tamano": 166460519
   },
   "mac": {
-    "version": "1.7.0",
+    "version": "1.9.0",
     "notas": [
-      "Pipo ahora te avisa cuando hay una versión nueva y la instala por ti, sin perder nada.",
-      "Activación con clave: YouTube y las descargas se activan en Ajustes › Activación."
+      "Nuevo: Pipo para Linux (Ubuntu, Debian, Mint y más), con las mismas funciones.",
+      "Nuevo: Karaoke. Canta sobre videos de karaoke de YouTube y el micrófono califica tu voz, con marcador de la noche y récords.",
+      "Más música: busca y escucha en SoundCloud, Bandcamp, Dailymotion, Internet Archive y Jamendo (vista YouTube › fuente).",
+      "Listas y álbumes de SoundCloud, Bandcamp, Jamendo e Internet Archive: ábrelos, escúchalos y descárgalos completos.",
+      "Videos de Dailymotion dentro de la app.",
+      "SoundCloud solo muestra las canciones que se pueden escuchar completas."
     ],
     "minimo": "0.0.0",
     "arm64": {
-      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/macos-v1.7.0/PipoMusicPlayer-Mac-arm64-1.7.0.dmg",
-      "sha256": "86e85d1b506af743aeae614b2afdab734fbdf47d6c2cec3365a20d91f98d7a87",
-      "tamano": 164912096
+      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/macos-v1.9.0/PipoMusicPlayer-Mac-arm64-1.9.0.dmg",
+      "sha256": "d6272fb95ba1c7261883b3265873210b75da8c92e4d63b256ccbfe84babfa723",
+      "tamano": 164845431
     },
     "x64": {
-      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/macos-v1.7.0/PipoMusicPlayer-Mac-x64-1.7.0.dmg",
-      "sha256": "0cd59660b6509e8cec4c0025bc527635fc3358aab6a36dcc92b8366b81b54b2f",
-      "tamano": 176019555
+      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/macos-v1.9.0/PipoMusicPlayer-Mac-x64-1.9.0.dmg",
+      "sha256": "32e360010562aa1645cc326ad44fd9209fdec65a68a777fc4ae7e4dda81a17bc",
+      "tamano": 176269267
     }
   },
   "linux": {
