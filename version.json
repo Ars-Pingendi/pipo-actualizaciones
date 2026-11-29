@@ -1,7 +1,7 @@
 {
   "android": {
-    "version": "1.20.1",
-    "codigo": 35,
+    "version": "1.20.2",
+    "codigo": 36,
     "minimo": 0,
     "notas": [
       "Más música: en la pestaña YouTube elige la fuente: SoundCloud, Bandcamp, Dailymotion, Internet Archive o Jamendo.",
@@ -10,9 +10,9 @@
       "Nueva pestaña Karaoke en la pantalla principal.",
       "SoundCloud solo muestra las canciones que se pueden escuchar completas."
     ],
-    "apk": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/android-v1.20.1/PipoMusicPlayer-1.20.1.apk",
-    "sha256": "531f05fef15f462b2b756b80a99b3ed95fa3e3dc39f2d96fc4c47eecaf821f9f",
-    "tamano": 16871624
+    "apk": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/android-v1.20.2/PipoMusicPlayer-1.20.2.apk",
+    "sha256": "f2a6532e690c11625cc59feb52812ed40819436323fc14b9057159826dad1cb6",
+    "tamano": 4927235
   },
   "windows": {
     "version": "1.8.1",
