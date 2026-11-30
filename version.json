@@ -28,8 +28,9 @@
     "tamano": 166421388
   },
   "mac": {
-    "version": "1.9.0",
+    "version": "1.9.1",
     "notas": [
+      "Nuevo WhatsApp de Pipo para pedir tu clave: +57 312 244 8912 (botón «Enviar por WhatsApp» en Activar Pipo).",
       "Nuevo: Pipo para Linux (Ubuntu, Debian, Mint y más), con las mismas funciones.",
       "Nuevo: Karaoke. Canta sobre videos de karaoke de YouTube y el micrófono califica tu voz, con marcador de la noche y récords.",
       "Más música: busca y escucha en SoundCloud, Bandcamp, Dailymotion, Internet Archive y Jamendo (vista YouTube › fuente).",
@@ -39,14 +40,14 @@
     ],
     "minimo": "0.0.0",
     "arm64": {
-      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/macos-v1.9.0/PipoMusicPlayer-Mac-arm64-1.9.0.dmg",
-      "sha256": "d6272fb95ba1c7261883b3265873210b75da8c92e4d63b256ccbfe84babfa723",
-      "tamano": 164845431
+      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/macos-v1.9.1/PipoMusicPlayer-Mac-arm64-1.9.1.dmg",
+      "sha256": "32e7b3e76f0c9634c50f0b8b62cbf0f8e878f6219be3c41b50c3318e3a188c13",
+      "tamano": 164845539
     },
     "x64": {
-      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/macos-v1.9.0/PipoMusicPlayer-Mac-x64-1.9.0.dmg",
-      "sha256": "32e360010562aa1645cc326ad44fd9209fdec65a68a777fc4ae7e4dda81a17bc",
-      "tamano": 176269267
+      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/macos-v1.9.1/PipoMusicPlayer-Mac-x64-1.9.1.dmg",
+      "sha256": "137067331c39643033b05a40894e6b7805efff9154b88c2dbf77c048eec850ea",
+      "tamano": 176269418
     }
   },
   "linux": {
