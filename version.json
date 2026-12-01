@@ -59,8 +59,9 @@
     }
   },
   "linux": {
-    "version": "1.10.1",
+    "version": "1.10.2",
     "notas": [
+      "La sección de música y videos de internet ahora se llama «En línea», y «Descargadas de YouTube» pasa a llamarse «Descargadas». Todo funciona igual que antes.",
       "Ahora puedes comprar tu clave de Pipo Pro en la tienda web, pagando con Nequi, PSE, Bancolombia, Daviplata o tarjeta, y la recibes al instante. Las claves compradas por WhatsApp siguen sirviendo.",
       "Nuevo: control por voz. Toca el micrófono 🎤 junto al buscador (o Ctrl+Shift+M; ⌘+Shift+M en Mac) y di «pon música de Shakira», «pon Despacito en YouTube», «siguiente», «pausa», «volumen al cincuenta», «¿qué está sonando?», «apágate en treinta minutos» o «karaoke de…». Di «ayuda» para ver más ejemplos. Funciona sin internet y el audio no sale de tu equipo. Se activa con tu clave de Pipo.",
       "Nuevo WhatsApp de Pipo para pedir tu clave: +57 312 244 8912 (botón «Enviar por WhatsApp» en Activar Pipo).",
@@ -73,14 +74,14 @@
     ],
     "minimo": "0.0.0",
     "appimage": {
-      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.10.1/PipoMusicPlayer-Linux-1.10.1.AppImage",
-      "sha256": "3f0ed5194333cfdb21a86ade477e83daf507409fe2fd3d785f69c6a29cddda90",
-      "tamano": 194325361
+      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.10.2/PipoMusicPlayer-Linux-1.10.2.AppImage",
+      "sha256": "faf056166eb72e44ebdda7a2a087d430ab2a64cbafccddedcc42b8fe5d511970",
+      "tamano": 194325302
     },
     "deb": {
-      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.10.1/PipoMusicPlayer-Linux-1.10.1.deb",
-      "sha256": "79a493d61fa591734c69fd11ddf4c81431595aa640eb8dfaf2854af9318395f7",
-      "tamano": 195892180
+      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.10.2/PipoMusicPlayer-Linux-1.10.2.deb",
+      "sha256": "7d762c9dd6e6e731ba1fc6e07ba1c81279b8964ac61177851c3dcd6e0f2f9ea5",
+      "tamano": 195892188
     }
   }
 }
