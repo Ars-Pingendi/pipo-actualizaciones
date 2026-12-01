@@ -51,8 +51,10 @@
     }
   },
   "linux": {
-    "version": "1.9.1",
+    "version": "1.10.1",
     "notas": [
+      "Ahora puedes comprar tu clave de Pipo Pro en la tienda web, pagando con Nequi, PSE, Bancolombia, Daviplata o tarjeta, y la recibes al instante. Las claves compradas por WhatsApp siguen sirviendo.",
+      "Nuevo: control por voz. Toca el micrófono 🎤 junto al buscador (o Ctrl+Shift+M; ⌘+Shift+M en Mac) y di «pon música de Shakira», «pon Despacito en YouTube», «siguiente», «pausa», «volumen al cincuenta», «¿qué está sonando?», «apágate en treinta minutos» o «karaoke de…». Di «ayuda» para ver más ejemplos. Funciona sin internet y el audio no sale de tu equipo. Se activa con tu clave de Pipo.",
       "Nuevo WhatsApp de Pipo para pedir tu clave: +57 312 244 8912 (botón «Enviar por WhatsApp» en Activar Pipo).",
       "Nuevo: Pipo para Linux (Ubuntu, Debian, Mint y más), con las mismas funciones.",
       "Nuevo: Karaoke. Canta sobre videos de karaoke de YouTube y el micrófono califica tu voz, con marcador de la noche y récords.",
@@ -63,14 +65,14 @@
     ],
     "minimo": "0.0.0",
     "appimage": {
-      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.9.1/PipoMusicPlayer-Linux-1.9.1.AppImage",
-      "sha256": "bf7ab6de2c0981e4cbfd3fbe8e1ab72cd816c7c9851e5bf51928b60ef833e52a",
-      "tamano": 158517363
+      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.10.1/PipoMusicPlayer-Linux-1.10.1.AppImage",
+      "sha256": "3f0ed5194333cfdb21a86ade477e83daf507409fe2fd3d785f69c6a29cddda90",
+      "tamano": 194325361
     },
     "deb": {
-      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.9.1/PipoMusicPlayer-Linux-1.9.1.deb",
-      "sha256": "c9bb0dcf5525d577a7b47eb4bc891b2d0645763b0eb4bed517749b63c3f8214d",
-      "tamano": 160132724
+      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.10.1/PipoMusicPlayer-Linux-1.10.1.deb",
+      "sha256": "79a493d61fa591734c69fd11ddf4c81431595aa640eb8dfaf2854af9318395f7",
+      "tamano": 195892180
     }
   }
 }
