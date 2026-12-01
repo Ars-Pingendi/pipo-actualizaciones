@@ -1,16 +1,17 @@
 {
   "android": {
-    "version": "1.21.2",
-    "codigo": 40,
+    "version": "1.21.3",
+    "codigo": 41,
     "minimo": 0,
     "notas": [
+      "Nuevo: prueba de Pro de 7 días. Desde que abres Pipo tienes todo (música en línea, descargas, karaoke, control por voz y más) durante 7 días; en Ajustes › Activación ves cuántos quedan. Al terminar, eso se activa con tu clave, que puedes comprar en línea desde la misma pantalla.",
       "La pestaña de música y videos de internet ahora se llama «En línea», y «Descargadas de YouTube» pasa a llamarse «Descargadas». Todo funciona igual que antes.",
       "Ahora puedes comprar tu clave de Pipo Pro en la tienda web, pagando con Nequi, PSE, Bancolombia, Daviplata o tarjeta, y la recibes al instante. Las claves compradas por WhatsApp siguen sirviendo.",
       "Control por voz: toca el micrófono 🎤 arriba en la pantalla principal o en «Reproduciendo» y di «pon música de Shakira», «pon Despacito en YouTube», «siguiente», «pausa», «sube el volumen», «¿qué está sonando?», «apágate en 30 minutos» o «karaoke de…». Di «ayuda» para ver más ejemplos. Se activa con tu clave de Pipo.",
       "Nuevo WhatsApp de Pipo para pedir tu clave: +57 312 244 8912 (botón «Enviar por WhatsApp» en Activar Pipo)."
     ],
-    "apk": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/android-v1.21.2/PipoMusicPlayer-1.21.2.apk",
-    "sha256": "b741816b0fcbc55fc9f4ecdc3b966ecf7f12d954be391bd489ce4442ea4807b4",
+    "apk": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/android-v1.21.3/PipoMusicPlayer-1.21.3.apk",
+    "sha256": "e5cd851612d8ae733ffd4a9288279c5af36ab9484c7fc93198ff51e3f0323c9f",
     "tamano": 4943735
   },
   "windows": {
