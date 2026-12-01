@@ -34,8 +34,9 @@
     "tamano": 202092584
   },
   "mac": {
-    "version": "1.10.2",
+    "version": "1.10.3",
     "notas": [
+      "Nuevo: prueba de Pro de 7 días. Desde que abres Pipo tienes todo (música en línea, descargas, karaoke, control por voz y más) durante 7 días; en Ajustes › Activación ves cuántos quedan. Al terminar, eso se activa con tu clave, que puedes comprar en línea desde la misma pantalla.",
       "La sección de música y videos de internet ahora se llama «En línea», y «Descargadas de YouTube» pasa a llamarse «Descargadas». Todo funciona igual que antes.",
       "Ahora puedes comprar tu clave de Pipo Pro en la tienda web, pagando con Nequi, PSE, Bancolombia, Daviplata o tarjeta, y la recibes al instante. Las claves compradas por WhatsApp siguen sirviendo.",
       "Nuevo: control por voz. Toca el micrófono 🎤 junto al buscador (o Ctrl+Shift+M; ⌘+Shift+M en Mac) y di «pon música de Shakira», «pon Despacito en YouTube», «siguiente», «pausa», «volumen al cincuenta», «¿qué está sonando?», «apágate en treinta minutos» o «karaoke de…». Di «ayuda» para ver más ejemplos. Funciona sin internet y el audio no sale de tu equipo. Se activa con tu clave de Pipo.",
@@ -49,14 +50,14 @@
     ],
     "minimo": "0.0.0",
     "arm64": {
-      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/macos-v1.10.2/PipoMusicPlayer-Mac-arm64-1.10.2.dmg",
-      "sha256": "bc0b7aa03988a6332dee8e21d4c75608f956780c960a345b680f0f0c00c52d6d",
-      "tamano": 201130039
+      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/macos-v1.10.3/PipoMusicPlayer-Mac-arm64-1.10.3.dmg",
+      "sha256": "b6eb17cf007f914450dc4dc6004e7a50ba55cbae2f8fccb1cbc327b465677694",
+      "tamano": 201131161
     },
     "x64": {
-      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/macos-v1.10.2/PipoMusicPlayer-Mac-x64-1.10.2.dmg",
-      "sha256": "d0e672c33ed5747f643a7c6c6288108d4520051dc610aecaf05b2501fd22d540",
-      "tamano": 212272971
+      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/macos-v1.10.3/PipoMusicPlayer-Mac-x64-1.10.3.dmg",
+      "sha256": "75684ffdf12aea2ba1130fb11ead79e17847dee28567a579ce58dd2021327e4d",
+      "tamano": 212274928
     }
   },
   "linux": {
