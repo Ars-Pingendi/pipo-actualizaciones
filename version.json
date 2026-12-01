@@ -15,8 +15,9 @@
     "tamano": 4943735
   },
   "windows": {
-    "version": "1.10.2",
+    "version": "1.10.3",
     "notas": [
+      "Nuevo: prueba de Pro de 7 días. Desde que abres Pipo tienes todo (música en línea, descargas, karaoke, control por voz y más) durante 7 días; en Ajustes › Activación ves cuántos quedan. Al terminar, eso se activa con tu clave, que puedes comprar en línea desde la misma pantalla.",
       "La sección de música y videos de internet ahora se llama «En línea», y «Descargadas de YouTube» pasa a llamarse «Descargadas». Todo funciona igual que antes.",
       "Ahora puedes comprar tu clave de Pipo Pro en la tienda web, pagando con Nequi, PSE, Bancolombia, Daviplata o tarjeta, y la recibes al instante. Las claves compradas por WhatsApp siguen sirviendo.",
       "Nuevo: control por voz. Toca el micrófono 🎤 junto al buscador (o Ctrl+Shift+M; ⌘+Shift+M en Mac) y di «pon música de Shakira», «pon Despacito en YouTube», «siguiente», «pausa», «volumen al cincuenta», «¿qué está sonando?», «apágate en treinta minutos» o «karaoke de…». Di «ayuda» para ver más ejemplos. Funciona sin internet y el audio no sale de tu equipo. Se activa con tu clave de Pipo.",
@@ -29,9 +30,9 @@
       "SoundCloud solo muestra las canciones que se pueden escuchar completas."
     ],
     "minimo": "0.0.0",
-    "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/windows-v1.10.2/PipoMusicPlayer-Setup-1.10.2.exe",
-    "sha256": "3147878e5c8b30c95cf6fa578691c3a539a638f5d8b4a8d983686cd1ca4da359",
-    "tamano": 202092584
+    "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/windows-v1.10.3/PipoMusicPlayer-Setup-1.10.3.exe",
+    "sha256": "96aee1645f701267e764ee391bbea53b88870f2f4833f6b0ffb0f93eeed159a7",
+    "tamano": 202093212
   },
   "mac": {
     "version": "1.10.3",
