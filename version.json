@@ -13,8 +13,10 @@
     "tamano": 4943735
   },
   "windows": {
-    "version": "1.9.1",
+    "version": "1.10.1",
     "notas": [
+      "Ahora puedes comprar tu clave de Pipo Pro en la tienda web, pagando con Nequi, PSE, Bancolombia, Daviplata o tarjeta, y la recibes al instante. Las claves compradas por WhatsApp siguen sirviendo.",
+      "Nuevo: control por voz. Toca el micrófono 🎤 junto al buscador (o Ctrl+Shift+M; ⌘+Shift+M en Mac) y di «pon música de Shakira», «pon Despacito en YouTube», «siguiente», «pausa», «volumen al cincuenta», «¿qué está sonando?», «apágate en treinta minutos» o «karaoke de…». Di «ayuda» para ver más ejemplos. Funciona sin internet y el audio no sale de tu equipo. Se activa con tu clave de Pipo.",
       "Nuevo WhatsApp de Pipo para pedir tu clave: +57 312 244 8912 (botón «Enviar por WhatsApp» en Activar Pipo).",
       "Nuevo: Pipo para Linux (Ubuntu, Debian, Mint y más), con las mismas funciones.",
       "Nuevo: Karaoke. Canta sobre videos de karaoke de YouTube y el micrófono califica tu voz, con marcador de la noche y récords.",
@@ -24,9 +26,9 @@
       "SoundCloud solo muestra las canciones que se pueden escuchar completas."
     ],
     "minimo": "0.0.0",
-    "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/windows-v1.9.1/PipoMusicPlayer-Setup-1.9.1.exe",
-    "sha256": "58f3d1b130187135dc82c6d749c259c0a305d3980ed130816edb50ea4db4555b",
-    "tamano": 166421388
+    "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/windows-v1.10.1/PipoMusicPlayer-Setup-1.10.1.exe",
+    "sha256": "a9bf98885e1e2f644a679f8c3c859fe5ecf07a92de624803c7cfb5b995c2cb15",
+    "tamano": 202092871
   },
   "mac": {
     "version": "1.9.1",
