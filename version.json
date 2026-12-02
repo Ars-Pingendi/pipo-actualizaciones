@@ -26,8 +26,9 @@
     "tamano": 5262837
   },
   "windows": {
-    "version": "1.15.0",
+    "version": "1.15.1",
     "notas": [
+      "Pipo estrena look: nuevas imágenes de Pipo en «Pipo reacciona», Pipo DJ, la batalla de karaoke y la invitación a amigos.",
       "Nuevo: temas de colores. En Ajustes › Temas eliges cómo se ve Pipo: Navidad, Tricolor, Verde y blanco, Azul y blanco o Rojo y blanco, a $5.000 cada uno, pago único y con o sin Pro. Al pagar recibes una clave de tema que pegas en la misma pantalla.",
       "Nuevo: invita a un amigo. Con Pipo activado, en Activación toca «Copiar mi invitación»: si tu amigo compra Pipo Pro con él, los dos reciben el tema Dorado, que Pipo activa solo.",
       "Nuevo: batalla de karaoke (Pro). En el karaoke, con dos o más cantantes, toca «⚔️ Batalla de karaoke» y elige a quién retar: los dos cantan la misma canción y Pipo compara los puntajes lado a lado. «Compartir en historias» guarda una imagen lista para Instagram, WhatsApp o TikTok y la deja copiada.",
@@ -51,9 +52,9 @@
       "SoundCloud solo muestra las canciones que se pueden escuchar completas."
     ],
     "minimo": "0.0.0",
-    "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/windows-v1.15.0/PipoMusicPlayer-Setup-1.15.0.exe",
-    "sha256": "8f2350aa0c70c961367a440d8da95400fcc15817197503b844abea65b065cc93",
-    "tamano": 202343685
+    "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/windows-v1.15.1/PipoMusicPlayer-Setup-1.15.1.exe",
+    "sha256": "42a86b91dfe386ecd34255b5d6e4b2081ffd5716ca76f0e267c61a1dab151d9c",
+    "tamano": 202537577
   },
   "mac": {
     "version": "1.15.0",
