@@ -58,8 +58,9 @@
     "tamano": 202537577
   },
   "mac": {
-    "version": "1.15.0",
+    "version": "1.15.1",
     "notas": [
+      "Pipo estrena look: nuevas imágenes de Pipo en «Pipo reacciona», Pipo DJ, la batalla de karaoke y la invitación a amigos.",
       "Nuevo: temas de colores. En Ajustes › Temas eliges cómo se ve Pipo: Navidad, Tricolor, Verde y blanco, Azul y blanco o Rojo y blanco, a $5.000 cada uno, pago único y con o sin Pro. Al pagar recibes una clave de tema que pegas en la misma pantalla.",
       "Nuevo: invita a un amigo. Con Pipo activado, en Activación toca «Copiar mi invitación»: si tu amigo compra Pipo Pro con él, los dos reciben el tema Dorado, que Pipo activa solo.",
       "Nuevo: batalla de karaoke (Pro). En el karaoke, con dos o más cantantes, toca «⚔️ Batalla de karaoke» y elige a quién retar: los dos cantan la misma canción y Pipo compara los puntajes lado a lado. «Compartir en historias» guarda una imagen lista para Instagram, WhatsApp o TikTok y la deja copiada.",
@@ -84,14 +85,14 @@
     ],
     "minimo": "0.0.0",
     "arm64": {
-      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/macos-v1.15.0/PipoMusicPlayer-Mac-arm64-1.15.0.dmg",
-      "sha256": "8fec8e0c0a7cfb79dbd9ceab918d5b8b88c73e9e37800cc6c6dc68b873475046",
-      "tamano": 201383804
+      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/macos-v1.15.1/PipoMusicPlayer-Mac-arm64-1.15.1.dmg",
+      "sha256": "bcc33a55634cffb32488648ba3812b369cde351f1518a65b3df047e429a751df",
+      "tamano": 201546743
     },
     "x64": {
-      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/macos-v1.15.0/PipoMusicPlayer-Mac-x64-1.15.0.dmg",
-      "sha256": "87ed1fe3684f10543fd5eef65c05d260eb9472fd104d7c8f8475bcb5a691d41d",
-      "tamano": 212591117
+      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/macos-v1.15.1/PipoMusicPlayer-Mac-x64-1.15.1.dmg",
+      "sha256": "7335f0e7c6d20df06f6a67d4f1d1b56d1611c3877062035c11817de7f0425402",
+      "tamano": 212877065
     }
   },
   "linux": {
