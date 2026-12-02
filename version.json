@@ -93,8 +93,9 @@
     }
   },
   "linux": {
-    "version": "1.15.0",
+    "version": "1.15.1",
     "notas": [
+      "Pipo estrena look: nuevas imágenes de Pipo en «Pipo reacciona», Pipo DJ, la batalla de karaoke y la invitación a amigos.",
       "Nuevo: temas de colores. En Ajustes › Temas eliges cómo se ve Pipo: Navidad, Tricolor, Verde y blanco, Azul y blanco o Rojo y blanco, a $5.000 cada uno, pago único y con o sin Pro. Al pagar recibes una clave de tema que pegas en la misma pantalla.",
       "Nuevo: invita a un amigo. Con Pipo activado, en Activación toca «Copiar mi invitación»: si tu amigo compra Pipo Pro con él, los dos reciben el tema Dorado, que Pipo activa solo.",
       "Nuevo: batalla de karaoke (Pro). En el karaoke, con dos o más cantantes, toca «⚔️ Batalla de karaoke» y elige a quién retar: los dos cantan la misma canción y Pipo compara los puntajes lado a lado. «Compartir en historias» guarda una imagen lista para Instagram, WhatsApp o TikTok y la deja copiada.",
@@ -119,14 +120,14 @@
     ],
     "minimo": "0.0.0",
     "appimage": {
-      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.15.0/PipoMusicPlayer-Linux-1.15.0.AppImage",
-      "sha256": "c2d63e8494b47f61c5455489d945887ff0c3d271cc2b4326a6cf7b02b4832cfa",
-      "tamano": 194575704
+      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.15.1/PipoMusicPlayer-Linux-1.15.1.AppImage",
+      "sha256": "45338050a4a7bd4f6f5f312bdd91de99c57eb4ef1702e21d3454ce5dab026b62",
+      "tamano": 194776458
     },
     "deb": {
-      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.15.0/PipoMusicPlayer-Linux-1.15.0.deb",
-      "sha256": "efe180ebd54b7649f24c35e1e252fa3de28a6613aa28fe1f538ddd2d3fc3fc4e",
-      "tamano": 195821724
+      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.15.1/PipoMusicPlayer-Linux-1.15.1.deb",
+      "sha256": "c9b98aebffb82c4c8045f4e1098ade340f18c203ddf1f6f31956ab1061ed179e",
+      "tamano": 196363700
     }
   }
 }
