@@ -1,9 +1,10 @@
 {
   "android": {
-    "version": "1.26.0",
-    "codigo": 46,
+    "version": "1.26.1",
+    "codigo": 47,
     "minimo": 0,
     "notas": [
+      "Pipo estrena look: nuevas imágenes de Pipo en «Pipo reacciona», Pipo DJ, la batalla de karaoke y la invitación a amigos.",
       "Nuevo: temas de colores. En Ajustes › Temas eliges cómo se ve Pipo: Navidad, Tricolor, Verde y blanco, Azul y blanco o Rojo y blanco, a $5.000 cada uno, pago único y con o sin Pro. Al pagar recibes una clave de tema que pegas en la misma pantalla.",
       "Nuevo: invita a un amigo. Con Pipo activado, en Ajustes › Temas o en Activación toca «Compartir mi enlace»: si tu amigo compra Pipo Pro con él, los dos reciben el tema Dorado, que Pipo activa solo.",
       "Nuevo: batalla de karaoke (Pro). En el karaoke, con dos o más cantantes, toca «⚔️ Batalla» y elige a quién retar: los dos cantan la misma canción y Pipo compara los puntajes lado a lado. Al final, «Compartir en historias» crea una imagen lista para Instagram, WhatsApp o TikTok, y la revancha está a un toque.",
@@ -21,9 +22,9 @@
       "Control por voz: toca el micrófono 🎤 arriba en la pantalla principal o en «Reproduciendo» y di «pon música de Shakira», «pon Despacito en YouTube», «siguiente», «pausa», «sube el volumen», «¿qué está sonando?», «apágate en 30 minutos» o «karaoke de…». Di «ayuda» para ver más ejemplos. Se activa con tu clave de Pipo.",
       "Nuevo WhatsApp de Pipo para pedir tu clave: +57 312 244 8912 (botón «Enviar por WhatsApp» en Activar Pipo)."
     ],
-    "apk": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/android-v1.26.0/PipoMusicPlayer-1.26.0.apk",
-    "sha256": "d0a0942b0d71a9fd7ac241906bb825dda438aea7045f949418ac3fd3883d3384",
-    "tamano": 5262837
+    "apk": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/android-v1.26.1/PipoMusicPlayer-1.26.1.apk",
+    "sha256": "9e45ede7b3a5bf8174cee4524c306578c5f1fa8f416954cca011a5d30b95bf9c",
+    "tamano": 5457296
   },
   "windows": {
     "version": "1.15.1",
