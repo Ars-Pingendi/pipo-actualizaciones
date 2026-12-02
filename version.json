@@ -26,8 +26,18 @@
     "tamano": 5262837
   },
   "windows": {
-    "version": "1.10.3",
+    "version": "1.15.0",
     "notas": [
+      "Nuevo: temas de colores. En Ajustes › Temas eliges cómo se ve Pipo: Navidad, Tricolor, Verde y blanco, Azul y blanco o Rojo y blanco, a $5.000 cada uno, pago único y con o sin Pro. Al pagar recibes una clave de tema que pegas en la misma pantalla.",
+      "Nuevo: invita a un amigo. Con Pipo activado, en Activación toca «Copiar mi invitación»: si tu amigo compra Pipo Pro con él, los dos reciben el tema Dorado, que Pipo activa solo.",
+      "Nuevo: batalla de karaoke (Pro). En el karaoke, con dos o más cantantes, toca «⚔️ Batalla de karaoke» y elige a quién retar: los dos cantan la misma canción y Pipo compara los puntajes lado a lado. «Compartir en historias» guarda una imagen lista para Instagram, WhatsApp o TikTok y la deja copiada.",
+      "Nuevo: Tu año con Pipo. En Inicio, la tarjeta «Tu año con Pipo» muestra tus minutos de música, tus canciones y artistas favoritos, los días con música y tu hora favorita, con una imagen para compartir en historias. Todo se calcula en tu computador.",
+      "Nuevo: Pipo DJ (Pro). En Inicio, la tarjeta Pipo DJ arma tu mezcla del día con tus artistas, canciones para ti y las que más te gustan, sin repetir artista seguido y con transiciones suaves. Cambia cada día.",
+      "Nuevo: Fiesta en el TV (Pro). Con «Pipo en la TV» activo, en el televisor abre «Reproduciendo» › Fiesta: aparece un código QR y cada invitado, desde la cámara de su celular y sin instalar nada, busca en tu música y agrega canciones a la cola del televisor. El TV muestra quién pidió cada una.",
+      "Nuevo: letras sincronizadas en pantalla completa (Pro). En «Reproduciendo», haz clic en el botón de letra: la línea que suena va grande y centrada, la pantalla no se apaga y al hacer clic en una línea la canción salta a ese momento. Pipo baila en la esquina. También en el televisor (Pipo para LG y Android TV 1.10.0 / 1.3.0). Si tienes un archivo .lrc con el mismo nombre de la canción, Pipo lo usa.",
+      "Nuevo: Pipo reacciona. En «Reproduciendo», Pipo salta con cada golpe de la música, baila cuando la canción va rápida, se pone gafas de sol con el reguetón y se duerme con el temporizador. Tócalo y verás. Se puede apagar en Ajustes › Reproducción.",
+      "Nuevo: transiciones suaves (Pro). La canción que termina se apaga despacio y la siguiente entra suave, como en una fiesta. Elige 3, 6, 9 o 12 segundos en Ajustes › Reproducción.",
+      "Temporizador de apagado más suave: el volumen baja poco a poco en los últimos 30 segundos.",
       "Nuevo: prueba de Pro de 7 días. Desde que abres Pipo tienes todo (música en línea, descargas, karaoke, control por voz y más) durante 7 días; en Ajustes › Activación ves cuántos quedan. Al terminar, eso se activa con tu clave, que puedes comprar en línea desde la misma pantalla.",
       "La sección de música y videos de internet ahora se llama «En línea», y «Descargadas de YouTube» pasa a llamarse «Descargadas». Todo funciona igual que antes.",
       "Ahora puedes comprar tu clave de Pipo Pro en la tienda web, pagando con Nequi, PSE, Bancolombia, Daviplata o tarjeta, y la recibes al instante. Las claves compradas por WhatsApp siguen sirviendo.",
@@ -41,9 +51,9 @@
       "SoundCloud solo muestra las canciones que se pueden escuchar completas."
     ],
     "minimo": "0.0.0",
-    "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/windows-v1.10.3/PipoMusicPlayer-Setup-1.10.3.exe",
-    "sha256": "96aee1645f701267e764ee391bbea53b88870f2f4833f6b0ffb0f93eeed159a7",
-    "tamano": 202093212
+    "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/windows-v1.15.0/PipoMusicPlayer-Setup-1.15.0.exe",
+    "sha256": "8f2350aa0c70c961367a440d8da95400fcc15817197503b844abea65b065cc93",
+    "tamano": 202343685
   },
   "mac": {
     "version": "1.10.3",
