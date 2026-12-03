@@ -96,8 +96,9 @@
     }
   },
   "linux": {
-    "version": "1.15.1",
+    "version": "1.16.0",
     "notas": [
+      "Nuevo: conecta la TV sin escribir la dirección. Abre Pipo en el televisor (LG, Android TV o Google TV): en Ajustes › Pipo en la TV aparece la TV; toca «Conectar» o escribe el código de 4 cifras que muestra. Necesita Pipo para LG 1.12.0 o Android TV 1.5.0.",
       "Pipo estrena look: nuevas imágenes de Pipo en «Pipo reacciona», Pipo DJ, la batalla de karaoke y la invitación a amigos.",
       "Nuevo: temas de colores. En Ajustes › Temas eliges cómo se ve Pipo: Navidad, Tricolor, Verde y blanco, Azul y blanco o Rojo y blanco, a $5.000 cada uno, pago único y con o sin Pro. Al pagar recibes una clave de tema que pegas en la misma pantalla.",
       "Nuevo: invita a un amigo. Con Pipo activado, en Activación toca «Copiar mi invitación»: si tu amigo compra Pipo Pro con él, los dos reciben el tema Dorado, que Pipo activa solo.",
@@ -123,14 +124,14 @@
     ],
     "minimo": "0.0.0",
     "appimage": {
-      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.15.1/PipoMusicPlayer-Linux-1.15.1.AppImage",
-      "sha256": "45338050a4a7bd4f6f5f312bdd91de99c57eb4ef1702e21d3454ce5dab026b62",
-      "tamano": 194776458
+      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.16.0/PipoMusicPlayer-Linux-1.16.0.AppImage",
+      "sha256": "d2b4399a3183ef15a11a9342abb3e16e2792fa700c4b5a495a9df7c02189a9be",
+      "tamano": 194776051
     },
     "deb": {
-      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.15.1/PipoMusicPlayer-Linux-1.15.1.deb",
-      "sha256": "c9b98aebffb82c4c8045f4e1098ade340f18c203ddf1f6f31956ab1061ed179e",
-      "tamano": 196363700
+      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.16.0/PipoMusicPlayer-Linux-1.16.0.deb",
+      "sha256": "4776183ba81834701f980aec6543445a611765b398e6bd09be717d34529f7dfd",
+      "tamano": 196362956
     }
   }
 }
