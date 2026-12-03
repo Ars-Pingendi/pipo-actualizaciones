@@ -99,8 +99,9 @@
     }
   },
   "linux": {
-    "version": "1.16.0",
+    "version": "1.16.1",
     "notas": [
+      "Más a la mano: «En línea» ahora se llama «Buscar en línea» y está en el menú justo debajo de Inicio, resaltada para encontrarla al instante.",
       "Nuevo: conecta la TV sin escribir la dirección. Abre Pipo en el televisor (LG, Android TV o Google TV): en Ajustes › Pipo en la TV aparece la TV; toca «Conectar» o escribe el código de 4 cifras que muestra. Necesita Pipo para LG 1.12.0 o Android TV 1.5.0.",
       "Pipo estrena look: nuevas imágenes de Pipo en «Pipo reacciona», Pipo DJ, la batalla de karaoke y la invitación a amigos.",
       "Nuevo: temas de colores. En Ajustes › Temas eliges cómo se ve Pipo: Navidad, Tricolor, Verde y blanco, Azul y blanco o Rojo y blanco, a $5.000 cada uno, pago único y con o sin Pro. Al pagar recibes una clave de tema que pegas en la misma pantalla.",
@@ -127,14 +128,14 @@
     ],
     "minimo": "0.0.0",
     "appimage": {
-      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.16.0/PipoMusicPlayer-Linux-1.16.0.AppImage",
-      "sha256": "d2b4399a3183ef15a11a9342abb3e16e2792fa700c4b5a495a9df7c02189a9be",
-      "tamano": 194776051
+      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.16.1/PipoMusicPlayer-Linux-1.16.1.AppImage",
+      "sha256": "88c0d39a1e5d5d5586fa7ddd449576f8295fd2d08641ba5aece06734c1c80573",
+      "tamano": 194776850
     },
     "deb": {
-      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.16.0/PipoMusicPlayer-Linux-1.16.0.deb",
-      "sha256": "4776183ba81834701f980aec6543445a611765b398e6bd09be717d34529f7dfd",
-      "tamano": 196362956
+      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.16.1/PipoMusicPlayer-Linux-1.16.1.deb",
+      "sha256": "bf12e52ea877634f0a2d6a23af06fa95acc5806abd24a94049df22a95dcdf46c",
+      "tamano": 196363684
     }
   }
 }
