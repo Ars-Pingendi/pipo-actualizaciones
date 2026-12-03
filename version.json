@@ -62,8 +62,9 @@
     "tamano": 202539464
   },
   "mac": {
-    "version": "1.16.0",
+    "version": "1.16.1",
     "notas": [
+      "Más a la mano: «En línea» ahora se llama «Buscar en línea» y está en el menú justo debajo de Inicio, resaltada para encontrarla al instante.",
       "Nuevo: conecta la TV sin escribir la dirección. Abre Pipo en el televisor (LG, Android TV o Google TV): en Ajustes › Pipo en la TV aparece la TV; toca «Conectar» o escribe el código de 4 cifras que muestra. Necesita Pipo para LG 1.12.0 o Android TV 1.5.0.",
       "Pipo estrena look: nuevas imágenes de Pipo en «Pipo reacciona», Pipo DJ, la batalla de karaoke y la invitación a amigos.",
       "Nuevo: temas de colores. En Ajustes › Temas eliges cómo se ve Pipo: Navidad, Tricolor, Verde y blanco, Azul y blanco o Rojo y blanco, a $5.000 cada uno, pago único y con o sin Pro. Al pagar recibes una clave de tema que pegas en la misma pantalla.",
@@ -90,14 +91,14 @@
     ],
     "minimo": "0.0.0",
     "arm64": {
-      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/macos-v1.16.0/PipoMusicPlayer-Mac-arm64-1.16.0.dmg",
-      "sha256": "9be7e25b54023969db247cb48fb93395ca6cf4322e26699546566e482c525f31",
-      "tamano": 201534000
+      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/macos-v1.16.1/PipoMusicPlayer-Mac-arm64-1.16.1.dmg",
+      "sha256": "9a29ed7e5b1459887a14f3cee0c93223cc4e380237a89d8c046c4a8330d046eb",
+      "tamano": 201534619
     },
     "x64": {
-      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/macos-v1.16.0/PipoMusicPlayer-Mac-x64-1.16.0.dmg",
-      "sha256": "0e136abc4149ea93ba5cbf0ac14fadd07e46f3cfae71277227facf7744853b72",
-      "tamano": 212895132
+      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/macos-v1.16.1/PipoMusicPlayer-Mac-x64-1.16.1.dmg",
+      "sha256": "bf847651cb3b4d2f0990c0be318e27ea289dc3192115ce24e7fd17d3c7111d02",
+      "tamano": 212893354
     }
   },
   "linux": {
