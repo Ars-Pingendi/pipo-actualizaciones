@@ -1,9 +1,10 @@
 {
   "android": {
-    "version": "1.27.0",
-    "codigo": 48,
+    "version": "1.27.1",
+    "codigo": 49,
     "minimo": 0,
     "notas": [
+      "Más a la mano: «En línea» ahora se llama «Buscar en línea» y está justo al lado de Inicio, con su lupa, para encontrar cualquier canción en segundos.",
       "Nuevo: conecta la TV sin escribir la dirección. Abre Pipo en el televisor (LG, Android TV o Google TV) y en el teléfono toca Ajustes › Pipo en la TV › «Escanear el QR de la TV». También puedes elegir la TV en la lista o escribir el código de 4 cifras que muestra. Necesita Pipo para LG 1.12.0 o Android TV 1.5.0.",
       "Pipo estrena look: nuevas imágenes de Pipo en «Pipo reacciona», Pipo DJ, la batalla de karaoke y la invitación a amigos.",
       "Nuevo: temas de colores. En Ajustes › Temas eliges cómo se ve Pipo: Navidad, Tricolor, Verde y blanco, Azul y blanco o Rojo y blanco, a $5.000 cada uno, pago único y con o sin Pro. Al pagar recibes una clave de tema que pegas en la misma pantalla.",
@@ -23,9 +24,9 @@
       "Control por voz: toca el micrófono 🎤 arriba en la pantalla principal o en «Reproduciendo» y di «pon música de Shakira», «pon Despacito en YouTube», «siguiente», «pausa», «sube el volumen», «¿qué está sonando?», «apágate en 30 minutos» o «karaoke de…». Di «ayuda» para ver más ejemplos. Se activa con tu clave de Pipo.",
       "Nuevo WhatsApp de Pipo para pedir tu clave: +57 312 244 8912 (botón «Enviar por WhatsApp» en Activar Pipo)."
     ],
-    "apk": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/android-v1.27.0/PipoMusicPlayer-1.27.0.apk",
-    "sha256": "a4752a66e244055d2754e2359cb4a3f5dee9bb0e00e7541d0b66ca9c531636f8",
-    "tamano": 5765428
+    "apk": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/android-v1.27.1/PipoMusicPlayer-1.27.1.apk",
+    "sha256": "9c322574429da366a31b99c627f6882b9802d5f3b14242d332664e0553f7c3d8",
+    "tamano": 5765424
   },
   "windows": {
     "version": "1.16.0",
