@@ -65,8 +65,9 @@
     "tamano": 202540395
   },
   "mac": {
-    "version": "1.17.0",
+    "version": "1.18.0",
     "notas": [
+      "Nuevo: «Ventana flotante» en los videos, para seguir viéndolos encima de otras aplicaciones. Además, «Siguiente» ya no te saca de la pantalla completa ni de la ventana flotante.",
       "Videos mejorados: botones «Siguiente» y «Anterior» para pasar entre los videos de la búsqueda (también con las teclas N y P), y al terminar uno sigue el próximo. Mientras ves un video, la barra de la música se oculta, y si sales del video (Esc) sigue sonando en una ventanita en la esquina: desde ahí vuelves a él o lo cierras. Y en Dailymotion ya puedes elegir «Videos» para verlos aquí.",
       "Más a la mano: «En línea» ahora se llama «Buscar en línea» y está en el menú justo debajo de Inicio, resaltada para encontrarla al instante.",
       "Nuevo: conecta la TV sin escribir la dirección. Abre Pipo en el televisor (LG, Android TV o Google TV): en Ajustes › Pipo en la TV aparece la TV; toca «Conectar» o escribe el código de 4 cifras que muestra. Necesita Pipo para LG 1.12.0 o Android TV 1.5.0.",
@@ -95,14 +96,14 @@
     ],
     "minimo": "0.0.0",
     "arm64": {
-      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/macos-v1.17.0/PipoMusicPlayer-Mac-arm64-1.17.0.dmg",
-      "sha256": "acb831fe463823344d6aaec711a5f8ef711657e0d26a99f19987d14cb6a3a5eb",
-      "tamano": 201536024
+      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/macos-v1.18.0/PipoMusicPlayer-Mac-arm64-1.18.0.dmg",
+      "sha256": "3eb3bee1102b65a7d7a0d68060d11cc0380ba0197fe45cd88c5feae56ac9f779",
+      "tamano": 201538251
     },
     "x64": {
-      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/macos-v1.17.0/PipoMusicPlayer-Mac-x64-1.17.0.dmg",
-      "sha256": "f639a22cf188cd1c2df4a69deb5a88f758ecdbdcc65b0ac67ea726583b7d6d8d",
-      "tamano": 212905424
+      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/macos-v1.18.0/PipoMusicPlayer-Mac-x64-1.18.0.dmg",
+      "sha256": "b98f7cda7381daaa543ea75bbf971b59b949f5856f97e798272a5884d0f4ad2e",
+      "tamano": 212902929
     }
   },
   "linux": {
