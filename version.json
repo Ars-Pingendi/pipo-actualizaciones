@@ -105,8 +105,9 @@
     }
   },
   "linux": {
-    "version": "1.17.0",
+    "version": "1.18.0",
     "notas": [
+      "Nuevo: «Ventana flotante» en los videos, para seguir viéndolos encima de otras aplicaciones. Además, «Siguiente» ya no te saca de la pantalla completa ni de la ventana flotante.",
       "Videos mejorados: botones «Siguiente» y «Anterior» para pasar entre los videos de la búsqueda (también con las teclas N y P), y al terminar uno sigue el próximo. Mientras ves un video, la barra de la música se oculta, y si sales del video (Esc) sigue sonando en una ventanita en la esquina: desde ahí vuelves a él o lo cierras. Y en Dailymotion ya puedes elegir «Videos» para verlos aquí.",
       "Más a la mano: «En línea» ahora se llama «Buscar en línea» y está en el menú justo debajo de Inicio, resaltada para encontrarla al instante.",
       "Nuevo: conecta la TV sin escribir la dirección. Abre Pipo en el televisor (LG, Android TV o Google TV): en Ajustes › Pipo en la TV aparece la TV; toca «Conectar» o escribe el código de 4 cifras que muestra. Necesita Pipo para LG 1.12.0 o Android TV 1.5.0.",
@@ -135,14 +136,14 @@
     ],
     "minimo": "0.0.0",
     "appimage": {
-      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.17.0/PipoMusicPlayer-Linux-1.17.0.AppImage",
-      "sha256": "db3a158e3793b6f18ae66261efdee848f21da65e97f274a2b6ac63f33fe15269",
-      "tamano": 194776484
+      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.18.0/PipoMusicPlayer-Linux-1.18.0.AppImage",
+      "sha256": "417764cccb7c0236ac6e12a32d429fcc620fdb24933c32e5529c134a030d9513",
+      "tamano": 194776637
     },
     "deb": {
-      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.17.0/PipoMusicPlayer-Linux-1.17.0.deb",
-      "sha256": "115ae08f19df9def53c0c5d39720ea116aeef789855d12355436177e6ec42edd",
-      "tamano": 196362844
+      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.18.0/PipoMusicPlayer-Linux-1.18.0.deb",
+      "sha256": "6b4fdadf4abcf06ca1e0326c5f8dfa77676c6c284cb9a610cd472141631cbab4",
+      "tamano": 196362180
     }
   }
 }
