@@ -30,8 +30,9 @@
     "tamano": 5781808
   },
   "windows": {
-    "version": "1.16.1",
+    "version": "1.17.0",
     "notas": [
+      "Videos mejorados: botones «Siguiente» y «Anterior» para pasar entre los videos de la búsqueda (también con las teclas N y P), y al terminar uno sigue el próximo. Mientras ves un video, la barra de la música se oculta, y si sales del video (Esc) sigue sonando en una ventanita en la esquina: desde ahí vuelves a él o lo cierras. Y en Dailymotion ya puedes elegir «Videos» para verlos aquí.",
       "Más a la mano: «En línea» ahora se llama «Buscar en línea» y está en el menú justo debajo de Inicio, resaltada para encontrarla al instante.",
       "Nuevo: conecta la TV sin escribir la dirección. Abre Pipo en el televisor (LG, Android TV o Google TV): en Ajustes › Pipo en la TV aparece la TV; toca «Conectar» o escribe el código de 4 cifras que muestra. Necesita Pipo para LG 1.12.0 o Android TV 1.5.0.",
       "Pipo estrena look: nuevas imágenes de Pipo en «Pipo reacciona», Pipo DJ, la batalla de karaoke y la invitación a amigos.",
@@ -58,9 +59,9 @@
       "SoundCloud solo muestra las canciones que se pueden escuchar completas."
     ],
     "minimo": "0.0.0",
-    "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/windows-v1.16.1/PipoMusicPlayer-Setup-1.16.1.exe",
-    "sha256": "e2261f9b4d2212cefc783c60f6afba5cb07ccb74dfbd1f959d3c5f30f63300a0",
-    "tamano": 202539464
+    "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/windows-v1.17.0/PipoMusicPlayer-Setup-1.17.0.exe",
+    "sha256": "401e87901e7baa6b992d4e8f4dc539746f4dbe37907100cf7b5b3a2cf91aa1c0",
+    "tamano": 202540395
   },
   "mac": {
     "version": "1.16.1",
