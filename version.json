@@ -1,9 +1,10 @@
 {
   "android": {
-    "version": "1.27.1",
-    "codigo": 49,
+    "version": "1.28.0",
+    "codigo": 50,
     "minimo": 0,
     "notas": [
+      "Videos mejorados: ahora tienen sus propios controles (pausa, adelantar y retroceder 10 s, barra de avance y pantalla completa), «Siguiente» y «Anterior» para pasar entre los videos de la búsqueda, y al terminar uno sigue el próximo. Mientras ves un video, la barra de la música se oculta, y si sales del video sigue sonando: la barra «Video en curso» te devuelve a él o lo cierra. Y en Dailymotion ya puedes elegir «Videos» para verlos en la app.",
       "Más a la mano: «En línea» ahora se llama «Buscar en línea» y está justo al lado de Inicio, con su lupa, para encontrar cualquier canción en segundos.",
       "Nuevo: conecta la TV sin escribir la dirección. Abre Pipo en el televisor (LG, Android TV o Google TV) y en el teléfono toca Ajustes › Pipo en la TV › «Escanear el QR de la TV». También puedes elegir la TV en la lista o escribir el código de 4 cifras que muestra. Necesita Pipo para LG 1.12.0 o Android TV 1.5.0.",
       "Pipo estrena look: nuevas imágenes de Pipo en «Pipo reacciona», Pipo DJ, la batalla de karaoke y la invitación a amigos.",
@@ -24,9 +25,9 @@
       "Control por voz: toca el micrófono 🎤 arriba en la pantalla principal o en «Reproduciendo» y di «pon música de Shakira», «pon Despacito en YouTube», «siguiente», «pausa», «sube el volumen», «¿qué está sonando?», «apágate en 30 minutos» o «karaoke de…». Di «ayuda» para ver más ejemplos. Se activa con tu clave de Pipo.",
       "Nuevo WhatsApp de Pipo para pedir tu clave: +57 312 244 8912 (botón «Enviar por WhatsApp» en Activar Pipo)."
     ],
-    "apk": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/android-v1.27.1/PipoMusicPlayer-1.27.1.apk",
-    "sha256": "9c322574429da366a31b99c627f6882b9802d5f3b14242d332664e0553f7c3d8",
-    "tamano": 5765424
+    "apk": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/android-v1.28.0/PipoMusicPlayer-1.28.0.apk",
+    "sha256": "50be21cb5925279a715ae2dd2aab55ce383560e8bdf330557a2c04f8475fd486",
+    "tamano": 5781808
   },
   "windows": {
     "version": "1.16.1",
