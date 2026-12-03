@@ -28,8 +28,9 @@
     "tamano": 5765428
   },
   "windows": {
-    "version": "1.15.1",
+    "version": "1.16.0",
     "notas": [
+      "Nuevo: conecta la TV sin escribir la dirección. Abre Pipo en el televisor (LG, Android TV o Google TV): en Ajustes › Pipo en la TV aparece la TV; toca «Conectar» o escribe el código de 4 cifras que muestra. Necesita Pipo para LG 1.12.0 o Android TV 1.5.0.",
       "Pipo estrena look: nuevas imágenes de Pipo en «Pipo reacciona», Pipo DJ, la batalla de karaoke y la invitación a amigos.",
       "Nuevo: temas de colores. En Ajustes › Temas eliges cómo se ve Pipo: Navidad, Tricolor, Verde y blanco, Azul y blanco o Rojo y blanco, a $5.000 cada uno, pago único y con o sin Pro. Al pagar recibes una clave de tema que pegas en la misma pantalla.",
       "Nuevo: invita a un amigo. Con Pipo activado, en Activación toca «Copiar mi invitación»: si tu amigo compra Pipo Pro con él, los dos reciben el tema Dorado, que Pipo activa solo.",
@@ -54,9 +55,9 @@
       "SoundCloud solo muestra las canciones que se pueden escuchar completas."
     ],
     "minimo": "0.0.0",
-    "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/windows-v1.15.1/PipoMusicPlayer-Setup-1.15.1.exe",
-    "sha256": "42a86b91dfe386ecd34255b5d6e4b2081ffd5716ca76f0e267c61a1dab151d9c",
-    "tamano": 202537577
+    "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/windows-v1.16.0/PipoMusicPlayer-Setup-1.16.0.exe",
+    "sha256": "5d4ffcb1a9c7d85b6b18827df244b7bef0fd2e471230de96210ed410ae50dcf1",
+    "tamano": 202538928
   },
   "mac": {
     "version": "1.16.0",
