@@ -117,8 +117,9 @@
     }
   },
   "linux": {
-    "version": "1.20.0",
+    "version": "1.20.1",
     "notas": [
+      "Arreglado: con la música en línea en el televisor (LG sobre todo), las canciones ya suenan completas. Antes podían cortarse a los pocos segundos o al minuto y pasar a la siguiente.",
       "Nuevo: elige muchas canciones de una vez. Al crear una lista, Pipo abre «Elegir canciones»: busca, marca todas las que quieras (o «Marcar todas») y agrégalas de un clic. En cualquier lista de canciones, Ctrl + clic marca varias y Mayús + clic marca un tramo (o clic derecho › «Seleccionar varias…»): luego las envías a una lista o a la cola, o las quitas juntas de una lista.",
       "Videos más confiables: si YouTube no deja ver un video de la forma rápida, Pipo ahora lo trae por otro camino (el mismo de la música) y lo ves mientras llega, en vez de mostrar «No se pudo reproducir el video».",
       "Nuevo: «Otra pantalla» en los videos. Si tienes un monitor, TV o proyector conectado al computador, el video se ve allá a pantalla completa y aquí te quedan los controles: pausar, adelantar, volumen, calidad, Siguiente y Anterior. Si hay varias pantallas, eliges en cuál. «Ver aquí» (o Esc en la otra pantalla) lo trae de vuelta justo donde iba.",
@@ -151,14 +152,14 @@
     ],
     "minimo": "0.0.0",
     "appimage": {
-      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.20.0/PipoMusicPlayer-Linux-1.20.0.AppImage",
-      "sha256": "1f070f0b469644eea8beb0a8876f0e65fefb0f22b4e1fa93390bb093e4df9420",
-      "tamano": 194756835
+      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.20.1/PipoMusicPlayer-Linux-1.20.1.AppImage",
+      "sha256": "4112b972d061c7e365b01edc9d22d6456b6aa2e76e92426d11f0e590833e30a1",
+      "tamano": 194756343
     },
     "deb": {
-      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.20.0/PipoMusicPlayer-Linux-1.20.0.deb",
-      "sha256": "93ee8dc79eeb817483e96957d24a33aca6d858775622d4d0b4d796baeb11a5a9",
-      "tamano": 196348548
+      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.20.1/PipoMusicPlayer-Linux-1.20.1.deb",
+      "sha256": "78e3634737c47d50a6742ef65023b11b5f298fa18dc57f996f43fe8744aa2592",
+      "tamano": 196349132
     }
   }
 }
