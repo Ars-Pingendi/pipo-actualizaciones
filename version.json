@@ -1,9 +1,10 @@
 {
   "android": {
-    "version": "1.29.0",
-    "codigo": 51,
+    "version": "1.30.0",
+    "codigo": 52,
     "minimo": 0,
     "notas": [
+      "Nuevo: elige muchas canciones de una vez. Al crear una lista, Pipo abre «Elegir canciones»: busca, toca todas las que quieras (o «Todas») y agrégalas de un solo toque. En Canciones, álbumes, artistas, géneros, carpetas, favoritos y listas, mantén presionada una canción (o toca el botón de selección) para marcar varias y enviarlas a una lista o a la cola; dentro de una lista también puedes quitar varias juntas.",
       "Nuevo: ventana flotante para los videos. Toca el botón de ventana flotante en los controles, o sal de la app con un video sonando, y sigue viéndolo encima de otras apps. Además, «Siguiente» ya no te saca de la pantalla completa: los videos siguen uno tras otro sin salir de ella.",
       "Videos mejorados: ahora tienen sus propios controles (pausa, adelantar y retroceder 10 s, barra de avance y pantalla completa), «Siguiente» y «Anterior» para pasar entre los videos de la búsqueda, y al terminar uno sigue el próximo. Mientras ves un video, la barra de la música se oculta, y si sales del video sigue sonando: la barra «Video en curso» te devuelve a él o lo cierra. Y en Dailymotion ya puedes elegir «Videos» para verlos en la app.",
       "Más a la mano: «En línea» ahora se llama «Buscar en línea» y está justo al lado de Inicio, con su lupa, para encontrar cualquier canción en segundos.",
@@ -26,9 +27,9 @@
       "Control por voz: toca el micrófono 🎤 arriba en la pantalla principal o en «Reproduciendo» y di «pon música de Shakira», «pon Despacito en YouTube», «siguiente», «pausa», «sube el volumen», «¿qué está sonando?», «apágate en 30 minutos» o «karaoke de…». Di «ayuda» para ver más ejemplos. Se activa con tu clave de Pipo.",
       "Nuevo WhatsApp de Pipo para pedir tu clave: +57 312 244 8912 (botón «Enviar por WhatsApp» en Activar Pipo)."
     ],
-    "apk": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/android-v1.29.0/PipoMusicPlayer-1.29.0.apk",
-    "sha256": "66a3775495e81a572744ae2a9fad77df12d79c3c754fad42d67916cd1f304e03",
-    "tamano": 5781860
+    "apk": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/android-v1.30.0/PipoMusicPlayer-1.30.0.apk",
+    "sha256": "bbadca7125f821deef16225f1764707be942876c92432a2d7e413f3f18f14f02",
+    "tamano": 5781856
   },
   "windows": {
     "version": "1.19.1",
