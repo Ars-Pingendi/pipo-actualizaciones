@@ -67,8 +67,9 @@
     "tamano": 202551267
   },
   "mac": {
-    "version": "1.18.0",
+    "version": "1.19.0",
     "notas": [
+      "Nuevo: «Otra pantalla» en los videos. Si tienes un monitor, TV o proyector conectado al computador, el video se ve allá a pantalla completa y aquí te quedan los controles: pausar, adelantar, volumen, calidad, Siguiente y Anterior. Si hay varias pantallas, eliges en cuál. «Ver aquí» (o Esc en la otra pantalla) lo trae de vuelta justo donde iba.",
       "Nuevo: «Ventana flotante» en los videos, para seguir viéndolos encima de otras aplicaciones. Además, «Siguiente» ya no te saca de la pantalla completa ni de la ventana flotante.",
       "Videos mejorados: botones «Siguiente» y «Anterior» para pasar entre los videos de la búsqueda (también con las teclas N y P), y al terminar uno sigue el próximo. Mientras ves un video, la barra de la música se oculta, y si sales del video (Esc) sigue sonando en una ventanita en la esquina: desde ahí vuelves a él o lo cierras. Y en Dailymotion ya puedes elegir «Videos» para verlos aquí.",
       "Más a la mano: «En línea» ahora se llama «Buscar en línea» y está en el menú justo debajo de Inicio, resaltada para encontrarla al instante.",
@@ -98,14 +99,14 @@
     ],
     "minimo": "0.0.0",
     "arm64": {
-      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/macos-v1.18.0/PipoMusicPlayer-Mac-arm64-1.18.0.dmg",
-      "sha256": "3eb3bee1102b65a7d7a0d68060d11cc0380ba0197fe45cd88c5feae56ac9f779",
-      "tamano": 201538251
+      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/macos-v1.19.0/PipoMusicPlayer-Mac-arm64-1.19.0.dmg",
+      "sha256": "70236ce33fd3eda45890de61cacc02f2e05bff798237a07ae5f08dac4935a577",
+      "tamano": 201584238
     },
     "x64": {
-      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/macos-v1.18.0/PipoMusicPlayer-Mac-x64-1.18.0.dmg",
-      "sha256": "b98f7cda7381daaa543ea75bbf971b59b949f5856f97e798272a5884d0f4ad2e",
-      "tamano": 212902929
+      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/macos-v1.19.0/PipoMusicPlayer-Mac-x64-1.19.0.dmg",
+      "sha256": "658076c144504affad9d15b52537eabef6d00e50b64eb56b5b9422edc5f5a969",
+      "tamano": 212900494
     }
   },
   "linux": {
