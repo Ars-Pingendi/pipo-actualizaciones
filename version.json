@@ -31,8 +31,9 @@
     "tamano": 5781860
   },
   "windows": {
-    "version": "1.18.0",
+    "version": "1.19.0",
     "notas": [
+      "Nuevo: «Otra pantalla» en los videos. Si tienes un monitor, TV o proyector conectado al computador, el video se ve allá a pantalla completa y aquí te quedan los controles: pausar, adelantar, volumen, calidad, Siguiente y Anterior. Si hay varias pantallas, eliges en cuál. «Ver aquí» (o Esc en la otra pantalla) lo trae de vuelta justo donde iba.",
       "Nuevo: «Ventana flotante» en los videos, para seguir viéndolos encima de otras aplicaciones. Además, «Siguiente» ya no te saca de la pantalla completa ni de la ventana flotante.",
       "Videos mejorados: botones «Siguiente» y «Anterior» para pasar entre los videos de la búsqueda (también con las teclas N y P), y al terminar uno sigue el próximo. Mientras ves un video, la barra de la música se oculta, y si sales del video (Esc) sigue sonando en una ventanita en la esquina: desde ahí vuelves a él o lo cierras. Y en Dailymotion ya puedes elegir «Videos» para verlos aquí.",
       "Más a la mano: «En línea» ahora se llama «Buscar en línea» y está en el menú justo debajo de Inicio, resaltada para encontrarla al instante.",
@@ -61,9 +62,9 @@
       "SoundCloud solo muestra las canciones que se pueden escuchar completas."
     ],
     "minimo": "0.0.0",
-    "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/windows-v1.18.0/PipoMusicPlayer-Setup-1.18.0.exe",
-    "sha256": "316c6dd80cedc6b40ecd3d5c6720b3be8432db71e652c3073aeba6865f8e4f62",
-    "tamano": 202540393
+    "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/windows-v1.19.0/PipoMusicPlayer-Setup-1.19.0.exe",
+    "sha256": "9e9fb84c689bdf5c46f990bf5ed3108cb039f8176ec390cb9996549204011576",
+    "tamano": 202551267
   },
   "mac": {
     "version": "1.18.0",
