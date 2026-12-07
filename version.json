@@ -32,8 +32,9 @@
     "tamano": 5781856
   },
   "windows": {
-    "version": "1.19.1",
+    "version": "1.20.0",
     "notas": [
+      "Nuevo: elige muchas canciones de una vez. Al crear una lista, Pipo abre «Elegir canciones»: busca, marca todas las que quieras (o «Marcar todas») y agrégalas de un clic. En cualquier lista de canciones, Ctrl + clic marca varias y Mayús + clic marca un tramo (o clic derecho › «Seleccionar varias…»): luego las envías a una lista o a la cola, o las quitas juntas de una lista.",
       "Videos más confiables: si YouTube no deja ver un video de la forma rápida, Pipo ahora lo trae por otro camino (el mismo de la música) y lo ves mientras llega, en vez de mostrar «No se pudo reproducir el video».",
       "Nuevo: «Otra pantalla» en los videos. Si tienes un monitor, TV o proyector conectado al computador, el video se ve allá a pantalla completa y aquí te quedan los controles: pausar, adelantar, volumen, calidad, Siguiente y Anterior. Si hay varias pantallas, eliges en cuál. «Ver aquí» (o Esc en la otra pantalla) lo trae de vuelta justo donde iba.",
       "Nuevo: «Ventana flotante» en los videos, para seguir viéndolos encima de otras aplicaciones. Además, «Siguiente» ya no te saca de la pantalla completa ni de la ventana flotante.",
@@ -64,9 +65,9 @@
       "SoundCloud solo muestra las canciones que se pueden escuchar completas."
     ],
     "minimo": "0.0.0",
-    "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/windows-v1.19.1/PipoMusicPlayer-Setup-1.19.1.exe",
-    "sha256": "1116a67cee4f81f0d2d78c7c36f792b41d7880371e4071be5097af57da0254aa",
-    "tamano": 202552044
+    "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/windows-v1.20.0/PipoMusicPlayer-Setup-1.20.0.exe",
+    "sha256": "a63e2f42afeb12eef215d007aed14df47160cf7d75e26c5891a8963ed8a89237",
+    "tamano": 202553872
   },
   "mac": {
     "version": "1.19.1",
