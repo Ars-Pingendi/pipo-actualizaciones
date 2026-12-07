@@ -110,8 +110,9 @@
     }
   },
   "linux": {
-    "version": "1.19.0",
+    "version": "1.19.1",
     "notas": [
+      "Videos más confiables: si YouTube no deja ver un video de la forma rápida, Pipo ahora lo trae por otro camino (el mismo de la música) y lo ves mientras llega, en vez de mostrar «No se pudo reproducir el video».",
       "Nuevo: «Otra pantalla» en los videos. Si tienes un monitor, TV o proyector conectado al computador, el video se ve allá a pantalla completa y aquí te quedan los controles: pausar, adelantar, volumen, calidad, Siguiente y Anterior. Si hay varias pantallas, eliges en cuál. «Ver aquí» (o Esc en la otra pantalla) lo trae de vuelta justo donde iba.",
       "Nuevo: «Ventana flotante» en los videos, para seguir viéndolos encima de otras aplicaciones. Además, «Siguiente» ya no te saca de la pantalla completa ni de la ventana flotante.",
       "Videos mejorados: botones «Siguiente» y «Anterior» para pasar entre los videos de la búsqueda (también con las teclas N y P), y al terminar uno sigue el próximo. Mientras ves un video, la barra de la música se oculta, y si sales del video (Esc) sigue sonando en una ventanita en la esquina: desde ahí vuelves a él o lo cierras. Y en Dailymotion ya puedes elegir «Videos» para verlos aquí.",
@@ -142,14 +143,14 @@
     ],
     "minimo": "0.0.0",
     "appimage": {
-      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.19.0/PipoMusicPlayer-Linux-1.19.0.AppImage",
-      "sha256": "f32d017db8b257a9bd10de7c48114117d60aa43148f596ded63d9fa6e655e779",
-      "tamano": 194752343
+      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.19.1/PipoMusicPlayer-Linux-1.19.1.AppImage",
+      "sha256": "4ab4ed8ea1615558fd6eb0f754a2b53bd9a3cedc621d82742dd069b1b1c29018",
+      "tamano": 194752364
     },
     "deb": {
-      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.19.0/PipoMusicPlayer-Linux-1.19.0.deb",
-      "sha256": "574df6069083275e38a9ac4790e6eef264858c00992caaa7829802bca35aca2b",
-      "tamano": 196348156
+      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.19.1/PipoMusicPlayer-Linux-1.19.1.deb",
+      "sha256": "751a7475e137e1f1c12c15a7e5429949a189809fec529ee5e6d4cbd40e3486ff",
+      "tamano": 196349596
     }
   }
 }
