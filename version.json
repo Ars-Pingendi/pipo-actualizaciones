@@ -32,8 +32,9 @@
     "tamano": 5781856
   },
   "windows": {
-    "version": "1.20.0",
+    "version": "1.20.1",
     "notas": [
+      "Arreglado: con la música en línea en el televisor (LG sobre todo), las canciones ya suenan completas. Antes podían cortarse a los pocos segundos o al minuto y pasar a la siguiente.",
       "Nuevo: elige muchas canciones de una vez. Al crear una lista, Pipo abre «Elegir canciones»: busca, marca todas las que quieras (o «Marcar todas») y agrégalas de un clic. En cualquier lista de canciones, Ctrl + clic marca varias y Mayús + clic marca un tramo (o clic derecho › «Seleccionar varias…»): luego las envías a una lista o a la cola, o las quitas juntas de una lista.",
       "Videos más confiables: si YouTube no deja ver un video de la forma rápida, Pipo ahora lo trae por otro camino (el mismo de la música) y lo ves mientras llega, en vez de mostrar «No se pudo reproducir el video».",
       "Nuevo: «Otra pantalla» en los videos. Si tienes un monitor, TV o proyector conectado al computador, el video se ve allá a pantalla completa y aquí te quedan los controles: pausar, adelantar, volumen, calidad, Siguiente y Anterior. Si hay varias pantallas, eliges en cuál. «Ver aquí» (o Esc en la otra pantalla) lo trae de vuelta justo donde iba.",
@@ -65,9 +66,9 @@
       "SoundCloud solo muestra las canciones que se pueden escuchar completas."
     ],
     "minimo": "0.0.0",
-    "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/windows-v1.20.0/PipoMusicPlayer-Setup-1.20.0.exe",
-    "sha256": "a63e2f42afeb12eef215d007aed14df47160cf7d75e26c5891a8963ed8a89237",
-    "tamano": 202553872
+    "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/windows-v1.20.1/PipoMusicPlayer-Setup-1.20.1.exe",
+    "sha256": "faf7d676435f5f34da6345acab4bbe87da27c9770f2a720f4206b39bd12a5a46",
+    "tamano": 202553939
   },
   "mac": {
     "version": "1.20.1",
