@@ -1,9 +1,10 @@
 {
   "android": {
-    "version": "1.30.4",
-    "codigo": 56,
+    "version": "1.31.0",
+    "codigo": 57,
     "minimo": 0,
     "notas": [
+      "Nuevo: Estilo de Pipo. En Ajustes › Estilo de Pipo cambias los colores de la app al instante. Para todos: Alto contraste, Navidad y Tricolor. Con Pipo Pro: Verde y blanco, Azul y blanco, Rojo y blanco y seis nuevos (Noche, Atardecer, Caribe, Cafetero, Lavanda y Neón), que también puedes usar durante la prueba de 7 días. Los temas ya no se venden por separado; si compraste uno, sigue siendo tuyo.",
       "Arreglado: los videos y canciones infantiles de YouTube (los marcados «para niños») ya se pueden ver y escuchar en Buscar en línea. Antes salía «Esa lista no está disponible».",
       "Nuevo: elige muchas canciones de una vez. Al crear una lista, Pipo abre «Elegir canciones»: busca, toca todas las que quieras (o «Todas») y agrégalas de un solo toque. En Canciones, álbumes, artistas, géneros, carpetas, favoritos y listas, mantén presionada una canción (o toca el botón de selección) para marcar varias y enviarlas a una lista o a la cola; dentro de una lista también puedes quitar varias juntas.",
       "Nuevo: ventana flotante para los videos. Toca el botón de ventana flotante en los controles, o sal de la app con un video sonando, y sigue viéndolo encima de otras apps. Además, «Siguiente» ya no te saca de la pantalla completa: los videos siguen uno tras otro sin salir de ella.",
@@ -11,8 +12,7 @@
       "Más a la mano: «En línea» ahora se llama «Buscar en línea» y está justo al lado de Inicio, con su lupa, para encontrar cualquier canción en segundos.",
       "Nuevo: conecta la TV sin escribir la dirección. Abre Pipo en el televisor (LG, Android TV o Google TV) y en el teléfono toca Ajustes › Pipo en la TV › «Escanear el QR de la TV». También puedes elegir la TV en la lista o escribir el código de 4 cifras que muestra. Necesita Pipo para LG 1.12.0 o Android TV 1.5.0.",
       "Pipo estrena look: nuevas imágenes de Pipo en «Pipo reacciona», Pipo DJ, la batalla de karaoke y la invitación a amigos.",
-      "Nuevo: temas de colores. En Ajustes › Temas eliges cómo se ve Pipo: Navidad, Tricolor, Verde y blanco, Azul y blanco o Rojo y blanco, a $5.000 cada uno, pago único y con o sin Pro. Al pagar recibes una clave de tema que pegas en la misma pantalla.",
-      "Nuevo: invita a un amigo. Con Pipo activado, en Ajustes › Temas o en Activación toca «Compartir mi enlace»: si tu amigo compra Pipo Pro con él, los dos reciben el tema Dorado, que Pipo activa solo.",
+      "Nuevo: invita a un amigo. Con Pipo activado, en Ajustes › Estilo de Pipo o en Activación toca «Compartir mi enlace»: si tu amigo compra Pipo Pro con él, los dos reciben el tema Dorado, que Pipo activa solo.",
       "Nuevo: batalla de karaoke (Pro). En el karaoke, con dos o más cantantes, toca «⚔️ Batalla» y elige a quién retar: los dos cantan la misma canción y Pipo compara los puntajes lado a lado. Al final, «Compartir en historias» crea una imagen lista para Instagram, WhatsApp o TikTok, y la revancha está a un toque.",
       "Nuevo: Tu año con Pipo. En Inicio, la tarjeta «Tu año con Pipo» muestra tus minutos de música, tus canciones y artistas favoritos, los días con música y tu hora favorita. Con «Compartir en historias» sale una imagen lista para publicar. Todo se calcula en tu teléfono.",
       "Nuevo: Pipo DJ (Pro). En Inicio, la tarjeta Pipo DJ arma tu mezcla del día con tus artistas, canciones para ti y las que más te gustan, sin repetir artista seguido y con transiciones suaves. Cambia cada día.",
@@ -28,9 +28,9 @@
       "Control por voz: toca el micrófono 🎤 arriba en la pantalla principal o en «Reproduciendo» y di «pon música de Shakira», «pon Despacito en YouTube», «siguiente», «pausa», «sube el volumen», «¿qué está sonando?», «apágate en 30 minutos» o «karaoke de…». Di «ayuda» para ver más ejemplos. Se activa con tu clave de Pipo.",
       "Nuevo WhatsApp de Pipo para pedir tu clave: +57 312 244 8912 (botón «Enviar por WhatsApp» en Activar Pipo)."
     ],
-    "apk": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/android-v1.30.4/PipoMusicPlayer-1.30.4.apk",
-    "sha256": "a310f2082865f69d763d2b83767f468f3114ceded08f24b2d1a06445a109c336",
-    "tamano": 5841921
+    "apk": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/android-v1.31.0/PipoMusicPlayer-1.31.0.apk",
+    "sha256": "aaf0f541e98a85631b9811f86593a2b193d8b460a42f3e2db0d41b67a0edcca2",
+    "tamano": 5841917
   },
   "windows": {
     "version": "1.20.1",
