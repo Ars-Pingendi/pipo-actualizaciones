@@ -124,8 +124,10 @@
     }
   },
   "linux": {
-    "version": "1.21.0",
+    "version": "1.22.0",
     "notas": [
+      "Nuevo: historial de búsqueda. Haz clic en el buscador de «Buscar en línea» y verás lo que buscaste antes, con su fuente y si eran canciones, videos o listas; un clic lo repite. Puedes quitar una búsqueda con ✕, borrar todo o apagar el historial. Se guarda solo en tu equipo.",
+      "Nuevo: «Escuchar más tarde» y «Ver más tarde». ¿Encontraste algo para después? Clic derecho en cualquier canción › «Escuchar más tarde», o en un video de Buscar en línea › «Ver más tarde». Las dos listas están en el menú de la izquierda, debajo de Favoritos, con reproducir todo y «Vaciar».",
       "Nuevo: Estilo de Pipo. En Ajustes › Estilo de Pipo cambias los colores de la app al instante. Para todos: Alto contraste, Navidad y Tricolor. Con Pipo Pro: Verde y blanco, Azul y blanco, Rojo y blanco y seis nuevos (Noche, Atardecer, Caribe, Cafetero, Lavanda y Neón), que también puedes usar durante la prueba de 7 días. Los temas ya no se venden por separado; si compraste uno, sigue siendo tuyo.",
       "Arreglado: con la música en línea en el televisor (LG sobre todo), las canciones ya suenan completas. Antes podían cortarse a los pocos segundos o al minuto y pasar a la siguiente.",
       "Nuevo: elige muchas canciones de una vez. Al crear una lista, Pipo abre «Elegir canciones»: busca, marca todas las que quieras (o «Marcar todas») y agrégalas de un clic. En cualquier lista de canciones, Ctrl + clic marca varias y Mayús + clic marca un tramo (o clic derecho › «Seleccionar varias…»): luego las envías a una lista o a la cola, o las quitas juntas de una lista.",
@@ -159,14 +161,14 @@
     ],
     "minimo": "0.0.0",
     "appimage": {
-      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.21.0/PipoMusicPlayer-Linux-1.21.0.AppImage",
-      "sha256": "d73475e48984b8ecf8688151ef3b20956be3d68467e72981eab07b9bb44bec26",
-      "tamano": 194756205
+      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.22.0/PipoMusicPlayer-Linux-1.22.0.AppImage",
+      "sha256": "f8ed3fc0d72c27435af58fe89351badcae4303e0b76be11fd346bcb9eb86a3d1",
+      "tamano": 194756305
     },
     "deb": {
-      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.21.0/PipoMusicPlayer-Linux-1.21.0.deb",
-      "sha256": "6d469a517240e73f6360c05ef030a1328072973860d1c43a146c154a0a32c08a",
-      "tamano": 196349096
+      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.22.0/PipoMusicPlayer-Linux-1.22.0.deb",
+      "sha256": "251687e72b453dfe9a0f3761ae4f8718a9ea490dd7ebdcae356948f38bbff1fe",
+      "tamano": 196351264
     }
   }
 }
