@@ -35,8 +35,10 @@
     "tamano": 5858305
   },
   "windows": {
-    "version": "1.21.0",
+    "version": "1.22.0",
     "notas": [
+      "Nuevo: historial de búsqueda. Haz clic en el buscador de «Buscar en línea» y verás lo que buscaste antes, con su fuente y si eran canciones, videos o listas; un clic lo repite. Puedes quitar una búsqueda con ✕, borrar todo o apagar el historial. Se guarda solo en tu equipo.",
+      "Nuevo: «Escuchar más tarde» y «Ver más tarde». ¿Encontraste algo para después? Clic derecho en cualquier canción › «Escuchar más tarde», o en un video de Buscar en línea › «Ver más tarde». Las dos listas están en el menú de la izquierda, debajo de Favoritos, con reproducir todo y «Vaciar».",
       "Nuevo: Estilo de Pipo. En Ajustes › Estilo de Pipo cambias los colores de la app al instante. Para todos: Alto contraste, Navidad y Tricolor. Con Pipo Pro: Verde y blanco, Azul y blanco, Rojo y blanco y seis nuevos (Noche, Atardecer, Caribe, Cafetero, Lavanda y Neón), que también puedes usar durante la prueba de 7 días. Los temas ya no se venden por separado; si compraste uno, sigue siendo tuyo.",
       "Arreglado: con la música en línea en el televisor (LG sobre todo), las canciones ya suenan completas. Antes podían cortarse a los pocos segundos o al minuto y pasar a la siguiente.",
       "Nuevo: elige muchas canciones de una vez. Al crear una lista, Pipo abre «Elegir canciones»: busca, marca todas las que quieras (o «Marcar todas») y agrégalas de un clic. En cualquier lista de canciones, Ctrl + clic marca varias y Mayús + clic marca un tramo (o clic derecho › «Seleccionar varias…»): luego las envías a una lista o a la cola, o las quitas juntas de una lista.",
@@ -69,9 +71,9 @@
       "SoundCloud solo muestra las canciones que se pueden escuchar completas."
     ],
     "minimo": "0.0.0",
-    "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/windows-v1.21.0/PipoMusicPlayer-Setup-1.21.0.exe",
-    "sha256": "2b6644f7f2280ea858b25991eaf2ebac745a3bad9ff41fff91fbb2058f9695e9",
-    "tamano": 202554474
+    "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/windows-v1.22.0/PipoMusicPlayer-Setup-1.22.0.exe",
+    "sha256": "85a056ebdd6209c83493dff6fc52f83ad170f851a3f5f516407a0eb7f0d863c8",
+    "tamano": 202556542
   },
   "mac": {
     "version": "1.21.0",
