@@ -1,9 +1,11 @@
 {
   "android": {
-    "version": "1.31.0",
-    "codigo": 57,
+    "version": "1.32.0",
+    "codigo": 58,
     "minimo": 0,
     "notas": [
+      "Nuevo: historial de búsqueda. Toca el buscador de «Buscar en línea» y verás lo que buscaste antes, con su fuente y si eran canciones, videos o listas; un toque lo repite. Puedes quitar una búsqueda con ✕, borrar todo o apagar el historial. Se guarda solo en tu teléfono.",
+      "Nuevo: «Escuchar más tarde» y «Ver más tarde». ¿Encontraste algo que quieres oír o ver luego? En el menú ⋮ de cualquier canción toca «Escuchar más tarde», o «Ver más tarde» en los videos de Buscar en línea. Las dos listas están en Biblioteca › Listas, con reproducir todo, quitar y vaciar.",
       "Nuevo: Estilo de Pipo. En Ajustes › Estilo de Pipo cambias los colores de la app al instante. Para todos: Alto contraste, Navidad y Tricolor. Con Pipo Pro: Verde y blanco, Azul y blanco, Rojo y blanco y seis nuevos (Noche, Atardecer, Caribe, Cafetero, Lavanda y Neón), que también puedes usar durante la prueba de 7 días. Los temas ya no se venden por separado; si compraste uno, sigue siendo tuyo.",
       "Arreglado: los videos y canciones infantiles de YouTube (los marcados «para niños») ya se pueden ver y escuchar en Buscar en línea. Antes salía «Esa lista no está disponible».",
       "Nuevo: elige muchas canciones de una vez. Al crear una lista, Pipo abre «Elegir canciones»: busca, toca todas las que quieras (o «Todas») y agrégalas de un solo toque. En Canciones, álbumes, artistas, géneros, carpetas, favoritos y listas, mantén presionada una canción (o toca el botón de selección) para marcar varias y enviarlas a una lista o a la cola; dentro de una lista también puedes quitar varias juntas.",
@@ -28,9 +30,9 @@
       "Control por voz: toca el micrófono 🎤 arriba en la pantalla principal o en «Reproduciendo» y di «pon música de Shakira», «pon Despacito en YouTube», «siguiente», «pausa», «sube el volumen», «¿qué está sonando?», «apágate en 30 minutos» o «karaoke de…». Di «ayuda» para ver más ejemplos. Se activa con tu clave de Pipo.",
       "Nuevo WhatsApp de Pipo para pedir tu clave: +57 312 244 8912 (botón «Enviar por WhatsApp» en Activar Pipo)."
     ],
-    "apk": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/android-v1.31.0/PipoMusicPlayer-1.31.0.apk",
-    "sha256": "aaf0f541e98a85631b9811f86593a2b193d8b460a42f3e2db0d41b67a0edcca2",
-    "tamano": 5841917
+    "apk": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/android-v1.32.0/PipoMusicPlayer-1.32.0.apk",
+    "sha256": "2d6d7acbe3461cebf3e3de26cd98a4dc107065ec11017e8c77a6eb2166c06acd",
+    "tamano": 5858305
   },
   "windows": {
     "version": "1.21.0",
