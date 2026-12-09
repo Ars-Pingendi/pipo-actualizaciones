@@ -33,8 +33,9 @@
     "tamano": 5841917
   },
   "windows": {
-    "version": "1.20.1",
+    "version": "1.21.0",
     "notas": [
+      "Nuevo: Estilo de Pipo. En Ajustes › Estilo de Pipo cambias los colores de la app al instante. Para todos: Alto contraste, Navidad y Tricolor. Con Pipo Pro: Verde y blanco, Azul y blanco, Rojo y blanco y seis nuevos (Noche, Atardecer, Caribe, Cafetero, Lavanda y Neón), que también puedes usar durante la prueba de 7 días. Los temas ya no se venden por separado; si compraste uno, sigue siendo tuyo.",
       "Arreglado: con la música en línea en el televisor (LG sobre todo), las canciones ya suenan completas. Antes podían cortarse a los pocos segundos o al minuto y pasar a la siguiente.",
       "Nuevo: elige muchas canciones de una vez. Al crear una lista, Pipo abre «Elegir canciones»: busca, marca todas las que quieras (o «Marcar todas») y agrégalas de un clic. En cualquier lista de canciones, Ctrl + clic marca varias y Mayús + clic marca un tramo (o clic derecho › «Seleccionar varias…»): luego las envías a una lista o a la cola, o las quitas juntas de una lista.",
       "Videos más confiables: si YouTube no deja ver un video de la forma rápida, Pipo ahora lo trae por otro camino (el mismo de la música) y lo ves mientras llega, en vez de mostrar «No se pudo reproducir el video».",
@@ -44,7 +45,6 @@
       "Más a la mano: «En línea» ahora se llama «Buscar en línea» y está en el menú justo debajo de Inicio, resaltada para encontrarla al instante.",
       "Nuevo: conecta la TV sin escribir la dirección. Abre Pipo en el televisor (LG, Android TV o Google TV): en Ajustes › Pipo en la TV aparece la TV; toca «Conectar» o escribe el código de 4 cifras que muestra. Necesita Pipo para LG 1.12.0 o Android TV 1.5.0.",
       "Pipo estrena look: nuevas imágenes de Pipo en «Pipo reacciona», Pipo DJ, la batalla de karaoke y la invitación a amigos.",
-      "Nuevo: temas de colores. En Ajustes › Temas eliges cómo se ve Pipo: Navidad, Tricolor, Verde y blanco, Azul y blanco o Rojo y blanco, a $5.000 cada uno, pago único y con o sin Pro. Al pagar recibes una clave de tema que pegas en la misma pantalla.",
       "Nuevo: invita a un amigo. Con Pipo activado, en Activación toca «Copiar mi invitación»: si tu amigo compra Pipo Pro con él, los dos reciben el tema Dorado, que Pipo activa solo.",
       "Nuevo: batalla de karaoke (Pro). En el karaoke, con dos o más cantantes, toca «⚔️ Batalla de karaoke» y elige a quién retar: los dos cantan la misma canción y Pipo compara los puntajes lado a lado. «Compartir en historias» guarda una imagen lista para Instagram, WhatsApp o TikTok y la deja copiada.",
       "Nuevo: Tu año con Pipo. En Inicio, la tarjeta «Tu año con Pipo» muestra tus minutos de música, tus canciones y artistas favoritos, los días con música y tu hora favorita, con una imagen para compartir en historias. Todo se calcula en tu computador.",
@@ -67,9 +67,9 @@
       "SoundCloud solo muestra las canciones que se pueden escuchar completas."
     ],
     "minimo": "0.0.0",
-    "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/windows-v1.20.1/PipoMusicPlayer-Setup-1.20.1.exe",
-    "sha256": "faf7d676435f5f34da6345acab4bbe87da27c9770f2a720f4206b39bd12a5a46",
-    "tamano": 202553939
+    "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/windows-v1.21.0/PipoMusicPlayer-Setup-1.21.0.exe",
+    "sha256": "2b6644f7f2280ea858b25991eaf2ebac745a3bad9ff41fff91fbb2058f9695e9",
+    "tamano": 202554474
   },
   "mac": {
     "version": "1.20.1",
