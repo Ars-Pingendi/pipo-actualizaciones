@@ -127,7 +127,7 @@
     }
   },
   "linux": {
-    "version": "1.23.0",
+    "version": "1.24.0",
     "notas": [
       "Nuevo (Pipo Pro): controla Pipo con Alexa. En Ajustes › Alexa haz clic en «Vincular con Alexa» y dile a tu Echo «Alexa, abre pipo music y vincula el código…» con los seis números que ves. Luego: «Alexa, dile a pipo music que ponga mi lista Para correr», «…que pase a la siguiente», «…que suba el volumen» o «…qué está sonando». La música sigue sonando en tu computador.",
       "Nuevo: historial de búsqueda. Haz clic en el buscador de «Buscar en línea» y verás lo que buscaste antes, con su fuente y si eran canciones, videos o listas; un clic lo repite. Puedes quitar una búsqueda con ✕, borrar todo o apagar el historial. Se guarda solo en tu equipo.",
@@ -165,14 +165,14 @@
     ],
     "minimo": "0.0.0",
     "appimage": {
-      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.23.0/PipoMusicPlayer-Linux-1.23.0.AppImage",
-      "sha256": "fd89ff0730046ad45514f5a4e83e60f2ab1702443744c8a53f17801a89f2b96c",
-      "tamano": 194760552
+      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.24.0/PipoMusicPlayer-Linux-1.24.0.AppImage",
+      "sha256": "b1d50eced5fcae23cd686176dd9f24c72c2827c206dd1fed9ac6d9c544c23705",
+      "tamano": 194760736
     },
     "deb": {
-      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.23.0/PipoMusicPlayer-Linux-1.23.0.deb",
-      "sha256": "2278756a5d601d05fa507f4bf883e288bd7d123b1bcb5f3a1337f6e52ed9dc78",
-      "tamano": 196354764
+      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.24.0/PipoMusicPlayer-Linux-1.24.0.deb",
+      "sha256": "eac1b89f73fbaeb52c69dd371aaa0f79cec213862528ec9c8140e2de980a4bf9",
+      "tamano": 196354668
     }
   }
 }
