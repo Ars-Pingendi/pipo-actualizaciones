@@ -36,8 +36,9 @@
     "tamano": 5874689
   },
   "windows": {
-    "version": "1.22.0",
+    "version": "1.23.0",
     "notas": [
+      "Nuevo (Pipo Pro): controla Pipo con Alexa. En Ajustes › Alexa haz clic en «Vincular con Alexa» y dile a tu Echo «Alexa, abre pipo music y vincula el código…» con los seis números que ves. Luego: «Alexa, dile a pipo music que ponga mi lista Para correr», «…que pase a la siguiente», «…que suba el volumen» o «…qué está sonando». La música sigue sonando en tu computador.",
       "Nuevo: historial de búsqueda. Haz clic en el buscador de «Buscar en línea» y verás lo que buscaste antes, con su fuente y si eran canciones, videos o listas; un clic lo repite. Puedes quitar una búsqueda con ✕, borrar todo o apagar el historial. Se guarda solo en tu equipo.",
       "Nuevo: «Escuchar más tarde» y «Ver más tarde». ¿Encontraste algo para después? Clic derecho en cualquier canción › «Escuchar más tarde», o en un video de Buscar en línea › «Ver más tarde». Las dos listas están en el menú de la izquierda, debajo de Favoritos, con reproducir todo y «Vaciar».",
       "Nuevo: Estilo de Pipo. En Ajustes › Estilo de Pipo cambias los colores de la app al instante. Para todos: Alto contraste, Navidad y Tricolor. Con Pipo Pro: Verde y blanco, Azul y blanco, Rojo y blanco y seis nuevos (Noche, Atardecer, Caribe, Cafetero, Lavanda y Neón), que también puedes usar durante la prueba de 7 días. Los temas ya no se venden por separado; si compraste uno, sigue siendo tuyo.",
@@ -72,9 +73,9 @@
       "SoundCloud solo muestra las canciones que se pueden escuchar completas."
     ],
     "minimo": "0.0.0",
-    "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/windows-v1.22.0/PipoMusicPlayer-Setup-1.22.0.exe",
-    "sha256": "85a056ebdd6209c83493dff6fc52f83ad170f851a3f5f516407a0eb7f0d863c8",
-    "tamano": 202556542
+    "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/windows-v1.23.0/PipoMusicPlayer-Setup-1.23.0.exe",
+    "sha256": "bae2e28783f6e25733c0fb46bc4ba48856642be75be1f275f243a59204c97bf5",
+    "tamano": 202558515
   },
   "mac": {
     "version": "1.23.0",
