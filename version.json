@@ -36,7 +36,7 @@
     "tamano": 5874689
   },
   "windows": {
-    "version": "1.23.0",
+    "version": "1.24.0",
     "notas": [
       "Nuevo (Pipo Pro): controla Pipo con Alexa. En Ajustes › Alexa haz clic en «Vincular con Alexa» y dile a tu Echo «Alexa, abre pipo music y vincula el código…» con los seis números que ves. Luego: «Alexa, dile a pipo music que ponga mi lista Para correr», «…que pase a la siguiente», «…que suba el volumen» o «…qué está sonando». La música sigue sonando en tu computador.",
       "Nuevo: historial de búsqueda. Haz clic en el buscador de «Buscar en línea» y verás lo que buscaste antes, con su fuente y si eran canciones, videos o listas; un clic lo repite. Puedes quitar una búsqueda con ✕, borrar todo o apagar el historial. Se guarda solo en tu equipo.",
@@ -73,9 +73,9 @@
       "SoundCloud solo muestra las canciones que se pueden escuchar completas."
     ],
     "minimo": "0.0.0",
-    "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/windows-v1.23.0/PipoMusicPlayer-Setup-1.23.0.exe",
-    "sha256": "bae2e28783f6e25733c0fb46bc4ba48856642be75be1f275f243a59204c97bf5",
-    "tamano": 202558515
+    "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/windows-v1.24.0/PipoMusicPlayer-Setup-1.24.0.exe",
+    "sha256": "e9b219479f17cfd5c2d8e622b2366b4bfadecd85732fef02f41910715b012170",
+    "tamano": 202558766
   },
   "mac": {
     "version": "1.24.0",
