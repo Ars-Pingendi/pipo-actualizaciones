@@ -128,8 +128,9 @@
     }
   },
   "linux": {
-    "version": "1.24.0",
+    "version": "1.25.0",
     "notas": [
+      "Nuevo: modo sin señal. Si estás oyendo música en línea y se va el internet, Pipo sigue de inmediato con tu música guardada: primero con las canciones del equipo o descargadas que tengas más adelante en la cola y, si no hay, con toda tu música guardada mezclada. Te avisa «Sin señal: sigo con tu música guardada». Consejo: descarga tus favoritas para oírlas siempre.",
       "Nuevo (Pipo Pro): controla Pipo con Alexa. En Ajustes › Alexa haz clic en «Vincular con Alexa» y dile a tu Echo «Alexa, abre pipo music y vincula el código…» con los seis números que ves. Luego: «Alexa, dile a pipo music que ponga mi lista Para correr», «…que pase a la siguiente», «…que suba el volumen» o «…qué está sonando». La música sigue sonando en tu computador.",
       "Nuevo: historial de búsqueda. Haz clic en el buscador de «Buscar en línea» y verás lo que buscaste antes, con su fuente y si eran canciones, videos o listas; un clic lo repite. Puedes quitar una búsqueda con ✕, borrar todo o apagar el historial. Se guarda solo en tu equipo.",
       "Nuevo: «Escuchar más tarde» y «Ver más tarde». ¿Encontraste algo para después? Clic derecho en cualquier canción › «Escuchar más tarde», o en un video de Buscar en línea › «Ver más tarde». Las dos listas están en el menú de la izquierda, debajo de Favoritos, con reproducir todo y «Vaciar».",
@@ -166,14 +167,14 @@
     ],
     "minimo": "0.0.0",
     "appimage": {
-      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.24.0/PipoMusicPlayer-Linux-1.24.0.AppImage",
-      "sha256": "b1d50eced5fcae23cd686176dd9f24c72c2827c206dd1fed9ac6d9c544c23705",
-      "tamano": 194760736
+      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.25.0/PipoMusicPlayer-Linux-1.25.0.AppImage",
+      "sha256": "e56c0d7f324188b1b53c74684526328cde039cd9f74e30095587bb96117d7008",
+      "tamano": 195063706
     },
     "deb": {
-      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.24.0/PipoMusicPlayer-Linux-1.24.0.deb",
-      "sha256": "eac1b89f73fbaeb52c69dd371aaa0f79cec213862528ec9c8140e2de980a4bf9",
-      "tamano": 196354668
+      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.25.0/PipoMusicPlayer-Linux-1.25.0.deb",
+      "sha256": "9eaffe0988c922c7cdb64a6d24112aeaf6427ff7a3d0dcbc48125db3de224d8a",
+      "tamano": 196587876
     }
   }
 }
