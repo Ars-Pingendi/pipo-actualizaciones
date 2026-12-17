@@ -82,8 +82,9 @@
     "tamano": 202601026
   },
   "mac": {
-    "version": "1.25.0",
+    "version": "1.26.0",
     "notas": [
+      "Nuevo: «Descargas» en el menú de la izquierda. Ahí ves cuántas canciones van, cuál se está bajando, cuáles esperan turno y cuáles fallaron, con una barra para cada lista. Las que fallan se reintentan con un clic, y si cierras Pipo, al volver a abrirlo sigue solo con lo pendiente.",
       "Nuevo: modo sin señal. Si estás oyendo música en línea y se va el internet, Pipo sigue de inmediato con tu música guardada: primero con las canciones del equipo o descargadas que tengas más adelante en la cola y, si no hay, con toda tu música guardada mezclada. Te avisa «Sin señal: sigo con tu música guardada». Consejo: descarga tus favoritas para oírlas siempre.",
       "Nuevo (Pipo Pro): controla Pipo con Alexa. En Ajustes › Alexa haz clic en «Vincular con Alexa» y dile a tu Echo «Alexa, abre pipo music y vincula el código…» con los seis números que ves. Luego: «Alexa, dile a pipo music que ponga mi lista Para correr», «…que pase a la siguiente», «…que suba el volumen» o «…qué está sonando». La música sigue sonando en tu computador.",
       "Nuevo: historial de búsqueda. Haz clic en el buscador de «Buscar en línea» y verás lo que buscaste antes, con su fuente y si eran canciones, videos o listas; un clic lo repite. Puedes quitar una búsqueda con ✕, borrar todo o apagar el historial. Se guarda solo en tu equipo.",
@@ -121,14 +122,14 @@
     ],
     "minimo": "0.0.0",
     "arm64": {
-      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/macos-v1.25.0/PipoMusicPlayer-Mac-arm64-1.25.0.dmg",
-      "sha256": "49079dbea60692d7bce8e7c6c309a546ca5c23536cedaa4537c34df4b8f2d7bf",
-      "tamano": 202081778
+      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/macos-v1.26.0/PipoMusicPlayer-Mac-arm64-1.26.0.dmg",
+      "sha256": "c57d348d7cd7f2fb25d5cfbbae7966532de67c18e44c311ac9adf68b7bdafeb9",
+      "tamano": 202088861
     },
     "x64": {
-      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/macos-v1.25.0/PipoMusicPlayer-Mac-x64-1.25.0.dmg",
-      "sha256": "96de7307b62b67a7cd0ca85ad1ad4f0c604aa4090ae4d0890e5d8b7de2a9adba",
-      "tamano": 213227760
+      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/macos-v1.26.0/PipoMusicPlayer-Mac-x64-1.26.0.dmg",
+      "sha256": "8f08d1b955cdaf6ad73adbae5a43f6d9ada2b395146894f0bd0d889a494dd79e",
+      "tamano": 213246448
     }
   },
   "linux": {
