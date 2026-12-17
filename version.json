@@ -39,8 +39,9 @@
     "tamano": 5907813
   },
   "windows": {
-    "version": "1.25.0",
+    "version": "1.26.0",
     "notas": [
+      "Nuevo: «Descargas» en el menú de la izquierda. Ahí ves cuántas canciones van, cuál se está bajando, cuáles esperan turno y cuáles fallaron, con una barra para cada lista. Las que fallan se reintentan con un clic, y si cierras Pipo, al volver a abrirlo sigue solo con lo pendiente.",
       "Nuevo: modo sin señal. Si estás oyendo música en línea y se va el internet, Pipo sigue de inmediato con tu música guardada: primero con las canciones del equipo o descargadas que tengas más adelante en la cola y, si no hay, con toda tu música guardada mezclada. Te avisa «Sin señal: sigo con tu música guardada». Consejo: descarga tus favoritas para oírlas siempre.",
       "Nuevo (Pipo Pro): controla Pipo con Alexa. En Ajustes › Alexa haz clic en «Vincular con Alexa» y dile a tu Echo «Alexa, abre pipo music y vincula el código…» con los seis números que ves. Luego: «Alexa, dile a pipo music que ponga mi lista Para correr», «…que pase a la siguiente», «…que suba el volumen» o «…qué está sonando». La música sigue sonando en tu computador.",
       "Nuevo: historial de búsqueda. Haz clic en el buscador de «Buscar en línea» y verás lo que buscaste antes, con su fuente y si eran canciones, videos o listas; un clic lo repite. Puedes quitar una búsqueda con ✕, borrar todo o apagar el historial. Se guarda solo en tu equipo.",
@@ -77,9 +78,9 @@
       "SoundCloud solo muestra las canciones que se pueden escuchar completas."
     ],
     "minimo": "0.0.0",
-    "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/windows-v1.25.0/PipoMusicPlayer-Setup-1.25.0.exe",
-    "sha256": "a4308f4658877b8b9c4ea7864124dccc77b03371db9670cf9726b7000a56d858",
-    "tamano": 202601026
+    "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/windows-v1.26.0/PipoMusicPlayer-Setup-1.26.0.exe",
+    "sha256": "9856eb8cae533720613db3efd0004e2be0b2cc2763dceeafea2489182925fcd2",
+    "tamano": 202605604
   },
   "mac": {
     "version": "1.26.0",
