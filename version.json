@@ -1,9 +1,10 @@
 {
   "android": {
-    "version": "1.38.0",
-    "codigo": 64,
+    "version": "1.38.1",
+    "codigo": 65,
     "minimo": 0,
     "notas": [
+      "Arreglo: la TV vuelve a ver los videos del teléfono. Si Android le quitó a Pipo el permiso para leerlos (por ejemplo, al elegir «Seleccionar fotos y videos»), Ajustes › TV te avisa y lo das de nuevo con un toque.",
       "Nuevo: pantalla «Descargas». Mientras Pipo descarga, una franja te dice «Descargando 12 de 60»; tócala (o Menú ⋮ › Descargas) y verás cuántas canciones van, cuál se está bajando, cuáles esperan turno y cuáles fallaron, con una barra para cada lista. Las que fallan se reintentan con un toque, y si Pipo se cierra, al volver a abrirlo sigue solo con lo pendiente.",
       "Nuevo: modo sin señal. Si estás oyendo música en línea y se va el internet, Pipo sigue de inmediato con tu música guardada: primero con las canciones del teléfono o descargadas que tengas más adelante en la cola y, si no hay, con toda tu música guardada mezclada. Te avisa «Sin señal: sigo con tu música guardada». Consejo: descarga tus favoritas para oírlas siempre.",
       "Nuevo: comparte tus listas con otras personas que usan Pipo. En una lista toca Compartir › «Compartir la lista (enlace de Pipo)» y envía el enlace por WhatsApp. Quien lo abre ve la lista y la guarda en su Pipo con un toque. Las canciones en línea llegan iguales; las de tu teléfono, Pipo las busca en el teléfono de quien la recibe y, con Pipo Pro, también en línea. ¿Te enviaron una? Biblioteca › Listas › «Abrir lista compartida».",
@@ -34,9 +35,9 @@
       "Control por voz: toca el micrófono 🎤 arriba en la pantalla principal o en «Reproduciendo» y di «pon música de Shakira», «pon Despacito en YouTube», «siguiente», «pausa», «sube el volumen», «¿qué está sonando?», «apágate en 30 minutos» o «karaoke de…». Di «ayuda» para ver más ejemplos. Se activa con tu clave de Pipo.",
       "Nuevo WhatsApp de Pipo para pedir tu clave: +57 312 244 8912 (botón «Enviar por WhatsApp» en Activar Pipo)."
     ],
-    "apk": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/android-v1.38.0/PipoMusicPlayer-1.38.0.apk",
-    "sha256": "94797322a8e9231bfe243bc7300092b1d0b68fee84fd588ae0be3d8a8e6b9422",
-    "tamano": 5907813
+    "apk": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/android-v1.38.1/PipoMusicPlayer-1.38.1.apk",
+    "sha256": "934fd8e575820ab751fe7d01113ca3ec27f3eca1072c977ac716223ea1f3f041",
+    "tamano": 5907857
   },
   "windows": {
     "version": "1.26.0",
