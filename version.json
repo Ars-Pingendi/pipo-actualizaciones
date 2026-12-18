@@ -41,8 +41,9 @@
     "tamano": 5957880
   },
   "windows": {
-    "version": "1.26.0",
+    "version": "1.27.0",
     "notas": [
+      "Nuevo en el ecualizador, «Volumen y escucha»: igualar volumen entre canciones (sube las bajitas y baja las muy fuertes), modo noche o carro, corrección para tus audífonos (busca tu modelo entre casi 1.500: JBL, Xiaomi, Samsung, Sony…) y «Ajuste a tu oído», una prueba de 2 minutos con pitidos que realza lo que oyes menos. Estas son de Pipo Pro, igual que el ajuste por aparato (cada parlante, carro o salida de audio recuerda su ecualizador). Gratis para todos: balance izquierda/derecha y sonido mono.",
       "Nuevo: «Descargas» en el menú de la izquierda. Ahí ves cuántas canciones van, cuál se está bajando, cuáles esperan turno y cuáles fallaron, con una barra para cada lista. Las que fallan se reintentan con un clic, y si cierras Pipo, al volver a abrirlo sigue solo con lo pendiente.",
       "Nuevo: modo sin señal. Si estás oyendo música en línea y se va el internet, Pipo sigue de inmediato con tu música guardada: primero con las canciones del equipo o descargadas que tengas más adelante en la cola y, si no hay, con toda tu música guardada mezclada. Te avisa «Sin señal: sigo con tu música guardada». Consejo: descarga tus favoritas para oírlas siempre.",
       "Nuevo (Pipo Pro): controla Pipo con Alexa. En Ajustes › Alexa haz clic en «Vincular con Alexa» y dile a tu Echo «Alexa, abre pipo music y vincula el código…» con los seis números que ves. Luego: «Alexa, dile a pipo music que ponga mi lista Para correr», «…que pase a la siguiente», «…que suba el volumen» o «…qué está sonando». La música sigue sonando en tu computador.",
@@ -80,9 +81,9 @@
       "SoundCloud solo muestra las canciones que se pueden escuchar completas."
     ],
     "minimo": "0.0.0",
-    "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/windows-v1.26.0/PipoMusicPlayer-Setup-1.26.0.exe",
-    "sha256": "9856eb8cae533720613db3efd0004e2be0b2cc2763dceeafea2489182925fcd2",
-    "tamano": 202605604
+    "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/windows-v1.27.0/PipoMusicPlayer-Setup-1.27.0.exe",
+    "sha256": "c7979cff627087b08a02626183cd3a2aa4ab1af56af5db703e67088987fa753c",
+    "tamano": 202638203
   },
   "mac": {
     "version": "1.27.0",
