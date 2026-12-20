@@ -95,7 +95,7 @@
     "tamano": 202640749
   },
   "mac": {
-    "version": "1.29.1",
+    "version": "1.29.2",
     "notas": [
       "Arreglo: al mandar una canción o un video a la TV, el teléfono o el PC deja de sonar. Antes seguían los dos a la vez y la música se oía con eco, como robótica.",
       "Nuevo en la TV: mientras ves un video en línea en el televisor, baja con las flechas o con la rueda del control mágico y aparece «A continuación», con videos parecidos que eliges sin dejar de ver el actual; al terminar uno, sigue el siguiente (tras 4 seguidos sin tocar el control, Pipo pregunta si sigues viendo). En Inicio de la TV y en Buscar en línea aparece «Para ti en línea», con lo parecido a lo último que viste o escuchaste en ese televisor. Necesita Pipo para LG 1.14.0 o Android TV 1.7.0.",
@@ -139,14 +139,14 @@
     ],
     "minimo": "0.0.0",
     "arm64": {
-      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/macos-v1.29.1/PipoMusicPlayer-Mac-arm64-1.29.1.dmg",
-      "sha256": "009fb49315c0680c875346d653181428abc48e6cd869c9123a7fdd0d2107f825",
-      "tamano": 202055756
+      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/macos-v1.29.2/PipoMusicPlayer-Mac-arm64-1.29.2.dmg",
+      "sha256": "61e5881bca058536def17ad32a0f7866a6ec92781fade94addee68e379fcf365",
+      "tamano": 202058775
     },
     "x64": {
-      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/macos-v1.29.1/PipoMusicPlayer-Mac-x64-1.29.1.dmg",
-      "sha256": "42592f1e1de34afa1fbeb8ceb0be29e8c37d1d942b74a462cb16797277bd23df",
-      "tamano": 213302138
+      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/macos-v1.29.2/PipoMusicPlayer-Mac-x64-1.29.2.dmg",
+      "sha256": "e44ee727e491a1be3c2c9327d02ee1c744b36d65cab3cfba54e8c73beb39f019",
+      "tamano": 213306912
     }
   },
   "linux": {
