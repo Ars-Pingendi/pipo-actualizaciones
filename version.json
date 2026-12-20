@@ -47,7 +47,7 @@
     "tamano": 5974260
   },
   "windows": {
-    "version": "1.29.1",
+    "version": "1.29.2",
     "notas": [
       "Arreglo: al mandar una canción o un video a la TV, el teléfono o el PC deja de sonar. Antes seguían los dos a la vez y la música se oía con eco, como robótica.",
       "Nuevo en la TV: mientras ves un video en línea en el televisor, baja con las flechas o con la rueda del control mágico y aparece «A continuación», con videos parecidos que eliges sin dejar de ver el actual; al terminar uno, sigue el siguiente (tras 4 seguidos sin tocar el control, Pipo pregunta si sigues viendo). En Inicio de la TV y en Buscar en línea aparece «Para ti en línea», con lo parecido a lo último que viste o escuchaste en ese televisor. Necesita Pipo para LG 1.14.0 o Android TV 1.7.0.",
@@ -90,9 +90,9 @@
       "SoundCloud solo muestra las canciones que se pueden escuchar completas."
     ],
     "minimo": "0.0.0",
-    "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/windows-v1.29.1/PipoMusicPlayer-Setup-1.29.1.exe",
-    "sha256": "49a9b43dcd151abc5f4f3f5455adf87e760d988e25ebfe7b34959bc90a4d906d",
-    "tamano": 202640334
+    "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/windows-v1.29.2/PipoMusicPlayer-Setup-1.29.2.exe",
+    "sha256": "4c7c4fdcf5627165b82b5174a7f35ff37be4673b76e0c8721ec0a6c06a609810",
+    "tamano": 202640749
   },
   "mac": {
     "version": "1.29.1",
