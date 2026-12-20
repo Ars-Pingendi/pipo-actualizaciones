@@ -150,7 +150,7 @@
     }
   },
   "linux": {
-    "version": "1.29.1",
+    "version": "1.29.2",
     "notas": [
       "Arreglo: al mandar una canción o un video a la TV, el teléfono o el PC deja de sonar. Antes seguían los dos a la vez y la música se oía con eco, como robótica.",
       "Nuevo en la TV: mientras ves un video en línea en el televisor, baja con las flechas o con la rueda del control mágico y aparece «A continuación», con videos parecidos que eliges sin dejar de ver el actual; al terminar uno, sigue el siguiente (tras 4 seguidos sin tocar el control, Pipo pregunta si sigues viendo). En Inicio de la TV y en Buscar en línea aparece «Para ti en línea», con lo parecido a lo último que viste o escuchaste en ese televisor. Necesita Pipo para LG 1.14.0 o Android TV 1.7.0.",
@@ -194,14 +194,14 @@
     ],
     "minimo": "0.0.0",
     "appimage": {
-      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.29.1/PipoMusicPlayer-Linux-1.29.1.AppImage",
-      "sha256": "e4b6d1c07ac6964b2f2c6b190248cf4fa047aa22561432eb013b3c60c78cc880",
-      "tamano": 195116725
+      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.29.2/PipoMusicPlayer-Linux-1.29.2.AppImage",
+      "sha256": "8d252921256caf0125bf794171330929649b63aa3f717ff8622b7fcbf6f5c93f",
+      "tamano": 195116877
     },
     "deb": {
-      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.29.1/PipoMusicPlayer-Linux-1.29.1.deb",
-      "sha256": "400d70b398616512a2f154706263c684a5fc3ef4717f262d7a9c8102f4c3ea09",
-      "tamano": 196866044
+      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.29.2/PipoMusicPlayer-Linux-1.29.2.deb",
+      "sha256": "b7422b8dea0301c1f8dd3fc67f12a90dcdf027c42d203b0397207b4b990021d5",
+      "tamano": 196336196
     }
   }
 }
