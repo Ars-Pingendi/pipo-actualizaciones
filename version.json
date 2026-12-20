@@ -148,8 +148,9 @@
     }
   },
   "linux": {
-    "version": "1.29.0",
+    "version": "1.29.1",
     "notas": [
+      "Arreglo: al mandar una canción o un video a la TV, el teléfono o el PC deja de sonar. Antes seguían los dos a la vez y la música se oía con eco, como robótica.",
       "Nuevo en la TV: mientras ves un video en línea en el televisor, baja con las flechas o con la rueda del control mágico y aparece «A continuación», con videos parecidos que eliges sin dejar de ver el actual; al terminar uno, sigue el siguiente (tras 4 seguidos sin tocar el control, Pipo pregunta si sigues viendo). En Inicio de la TV y en Buscar en línea aparece «Para ti en línea», con lo parecido a lo último que viste o escuchaste en ese televisor. Necesita Pipo para LG 1.14.0 o Android TV 1.7.0.",
       "Recomendaciones más tuyas: si saltas una canción en sus primeros segundos, Pipo te la recomienda menos (y si escuchas completa una que habías saltado, te la perdona). Con clic derecho (o ⋮) en cualquier canción hay «No me gusta» y «No recomendar a [artista]»; lo deshaces en Ajustes › Recomendaciones. Con Pipo Pro: hasta 5 listas de canciones parecidas en Inicio que no repiten lo que ya escuchaste, «Seguir sonando» (cuando se acaba la cola, Pipo sigue con música parecida; se apaga en Ajustes › Reproducción) y Pipo DJ con una canción nueva para ti de cada cuatro. Todo lo que Pipo aprende se queda en tu equipo.",
       "Nuevo en el ecualizador, «Volumen y escucha»: igualar volumen entre canciones (sube las bajitas y baja las muy fuertes), modo noche o carro, corrección para tus audífonos (busca tu modelo entre casi 1.500: JBL, Xiaomi, Samsung, Sony…) y «Ajuste a tu oído», una prueba de 2 minutos con pitidos que realza lo que oyes menos. Estas son de Pipo Pro, igual que el ajuste por aparato (cada parlante, carro o salida de audio recuerda su ecualizador). Gratis para todos: balance izquierda/derecha y sonido mono.",
@@ -191,14 +192,14 @@
     ],
     "minimo": "0.0.0",
     "appimage": {
-      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.29.0/PipoMusicPlayer-Linux-1.29.0.AppImage",
-      "sha256": "af721dcb147de3a6d4cea0ecc384c0c37943ff1b561ca9e2f9c189300036d4e3",
-      "tamano": 195116931
+      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.29.1/PipoMusicPlayer-Linux-1.29.1.AppImage",
+      "sha256": "e4b6d1c07ac6964b2f2c6b190248cf4fa047aa22561432eb013b3c60c78cc880",
+      "tamano": 195116725
     },
     "deb": {
-      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.29.0/PipoMusicPlayer-Linux-1.29.0.deb",
-      "sha256": "afc79110034ffe59fee6f512aa2cc3e7e71133509479af30cb1dc56bad2a2945",
-      "tamano": 196866028
+      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.29.1/PipoMusicPlayer-Linux-1.29.1.deb",
+      "sha256": "400d70b398616512a2f154706263c684a5fc3ef4717f262d7a9c8102f4c3ea09",
+      "tamano": 196866044
     }
   }
 }
