@@ -1,9 +1,10 @@
 {
   "android": {
-    "version": "1.41.0",
-    "codigo": 70,
+    "version": "1.41.2",
+    "codigo": 72,
     "minimo": 0,
     "notas": [
+      "Arreglo para Google TV y Android TV: si instalas Pipo Music Player en el televisor y lo manejas con el control, la pantalla ya no se sale por los bordes del televisor, se ve claramente qué botón está elegido (con un marco del color de Pipo), las flechas ya no se pierden en botones escondidos detrás de la pantalla abierta, izquierda y derecha no cambian de pestaña sin querer (para cambiar, sube a las pestañas), los controles del video aparecen con la primera flecha y el ecualizador se ajusta con «OK» y arriba/abajo. En el teléfono todo sigue igual.",
       "Nuevo en la TV: mientras ves un video en línea en el televisor, baja con las flechas o con la rueda del control mágico y aparece «A continuación», con videos parecidos que eliges sin dejar de ver el actual; al terminar uno, sigue el siguiente (tras 4 seguidos sin tocar el control, Pipo pregunta si sigues viendo). En Inicio de la TV y en Buscar en línea aparece «Para ti en línea», con lo parecido a lo último que viste o escuchaste en ese televisor. Necesita Pipo para LG 1.14.0 o Android TV 1.7.0.",
       "Arreglo: si Android le da a Pipo un acceso limitado a tus fotos y videos (o lo deja en «Preguntar siempre»), la TV no ve tus películas nuevas. Ahora Ajustes › Pipo en la TV te lo avisa y con un toque eliges «Permitir todo».",
       "Arreglo: la TV vuelve a mostrar las películas grandes del teléfono (por ejemplo, 4K de muchos GB). Cuando Android no lograba leer la duración del archivo, Pipo lo escondía y la TV decía «Todavía no hay videos».",
@@ -40,8 +41,8 @@
       "Control por voz: toca el micrófono 🎤 arriba en la pantalla principal o en «Reproduciendo» y di «pon música de Shakira», «pon Despacito en YouTube», «siguiente», «pausa», «sube el volumen», «¿qué está sonando?», «apágate en 30 minutos» o «karaoke de…». Di «ayuda» para ver más ejemplos. Se activa con tu clave de Pipo.",
       "Nuevo WhatsApp de Pipo para pedir tu clave: +57 312 244 8912 (botón «Enviar por WhatsApp» en Activar Pipo)."
     ],
-    "apk": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/android-v1.41.0/PipoMusicPlayer-1.41.0.apk",
-    "sha256": "c471a2429e1f81410dbb762623ceb5b045548d47a25c9d6ac28c9b58a34a6fc6",
+    "apk": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/android-v1.41.2/PipoMusicPlayer-1.41.2.apk",
+    "sha256": "0cfbb6f7310a9577c968670f567526485ae37c6ec36f6529f51e1b30f1cffd99",
     "tamano": 5974260
   },
   "windows": {
