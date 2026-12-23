@@ -157,8 +157,9 @@
     }
   },
   "linux": {
-    "version": "1.30.0",
+    "version": "1.31.0",
     "notas": [
+      "Pipo más fácil de usar: el menú lateral está más ordenado y «Ajustes» siempre queda a la vista, con un índice de siete grupos. En Ajustes › Apariencia puedes agrandar el texto de toda la app. El menú de cada canción es más corto, con el resto en «Más opciones». Si vacías la cola, la canción actual sigue sonando y puedes deshacerlo.",
       "Karaoke mejorado (Pro): antes de cantar aparece quién canta y qué canción, y empiezas cuando haces clic en «¡Estoy listo!». Mientras cantas, una línea muestra tu voz en vivo (verde cuando vas afinado, naranja cuando no) y puedes pausar sin que te baje el puntaje. Al terminar, Pipo te da consejos para mejorar y ganas insignias (Debut, Micrófono dorado, Oído fino, Récord de la casa y más). En Marcador ves la mejor marca, el promedio y las insignias de cada uno. Todo se queda en tu equipo.",
       "Arreglo: al mandar una canción o un video a la TV, el teléfono o el PC deja de sonar. Antes seguían los dos a la vez y la música se oía con eco, como robótica.",
       "Nuevo en la TV: mientras ves un video en línea en el televisor, baja con las flechas o con la rueda del control mágico y aparece «A continuación», con videos parecidos que eliges sin dejar de ver el actual; al terminar uno, sigue el siguiente (tras 4 seguidos sin tocar el control, Pipo pregunta si sigues viendo). En Inicio de la TV y en Buscar en línea aparece «Para ti en línea», con lo parecido a lo último que viste o escuchaste en ese televisor. Necesita Pipo para LG 1.14.0 o Android TV 1.7.0.",
@@ -202,14 +203,14 @@
     ],
     "minimo": "0.0.0",
     "appimage": {
-      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.30.0/PipoMusicPlayer-Linux-1.30.0.AppImage",
-      "sha256": "6c3a558d43a6695bb631baba59d54725ef3a2663843eb7ce9c73f6531b896c91",
-      "tamano": 195116757
+      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.31.0/PipoMusicPlayer-Linux-1.31.0.AppImage",
+      "sha256": "6855beb6ec261e4e94ee61ebf60ffd77db6b1c926d2c5dea7fc0262ed207cf22",
+      "tamano": 195121067
     },
     "deb": {
-      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.30.0/PipoMusicPlayer-Linux-1.30.0.deb",
-      "sha256": "1895a9450dc10ee473dc116ba88b530940c49d32717d777d4491ed780cb966f3",
-      "tamano": 196876700
+      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/linux-v1.31.0/PipoMusicPlayer-Linux-1.31.0.deb",
+      "sha256": "525448a4c9c97299bf28e0b271c3e27b9224900fce9e5b50c27a67c2bd34bfcf",
+      "tamano": 196885364
     }
   }
 }
