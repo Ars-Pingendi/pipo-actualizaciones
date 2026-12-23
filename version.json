@@ -102,8 +102,10 @@
     "tamano": 202643971
   },
   "mac": {
-    "version": "1.29.2",
+    "version": "1.31.0",
     "notas": [
+      "Pipo más fácil de usar: el menú lateral está más ordenado y «Ajustes» siempre queda a la vista, con un índice de siete grupos. En Ajustes › Apariencia puedes agrandar el texto de toda la app. El menú de cada canción es más corto, con el resto en «Más opciones». Si vacías la cola, la canción actual sigue sonando y puedes deshacerlo.",
+      "Karaoke mejorado (Pro): antes de cantar aparece quién canta y qué canción, y empiezas cuando haces clic en «¡Estoy listo!». Mientras cantas, una línea muestra tu voz en vivo (verde cuando vas afinado, naranja cuando no) y puedes pausar sin que te baje el puntaje. Al terminar, Pipo te da consejos para mejorar y ganas insignias (Debut, Micrófono dorado, Oído fino, Récord de la casa y más). En Marcador ves la mejor marca, el promedio y las insignias de cada uno. Todo se queda en tu equipo.",
       "Arreglo: al mandar una canción o un video a la TV, el teléfono o el PC deja de sonar. Antes seguían los dos a la vez y la música se oía con eco, como robótica.",
       "Nuevo en la TV: mientras ves un video en línea en el televisor, baja con las flechas o con la rueda del control mágico y aparece «A continuación», con videos parecidos que eliges sin dejar de ver el actual; al terminar uno, sigue el siguiente (tras 4 seguidos sin tocar el control, Pipo pregunta si sigues viendo). En Inicio de la TV y en Buscar en línea aparece «Para ti en línea», con lo parecido a lo último que viste o escuchaste en ese televisor. Necesita Pipo para LG 1.14.0 o Android TV 1.7.0.",
       "Recomendaciones más tuyas: si saltas una canción en sus primeros segundos, Pipo te la recomienda menos (y si escuchas completa una que habías saltado, te la perdona). Con clic derecho (o ⋮) en cualquier canción hay «No me gusta» y «No recomendar a [artista]»; lo deshaces en Ajustes › Recomendaciones. Con Pipo Pro: hasta 5 listas de canciones parecidas en Inicio que no repiten lo que ya escuchaste, «Seguir sonando» (cuando se acaba la cola, Pipo sigue con música parecida; se apaga en Ajustes › Reproducción) y Pipo DJ con una canción nueva para ti de cada cuatro. Todo lo que Pipo aprende se queda en tu equipo.",
@@ -146,14 +148,14 @@
     ],
     "minimo": "0.0.0",
     "arm64": {
-      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/macos-v1.29.2/PipoMusicPlayer-Mac-arm64-1.29.2.dmg",
-      "sha256": "61e5881bca058536def17ad32a0f7866a6ec92781fade94addee68e379fcf365",
-      "tamano": 202058775
+      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/macos-v1.31.0/PipoMusicPlayer-Mac-arm64-1.31.0.dmg",
+      "sha256": "7d7c836835f327ca3ec76a88c9b26dfad510ac90a668a04490eb2b6339616f30",
+      "tamano": 202007972
     },
     "x64": {
-      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/macos-v1.29.2/PipoMusicPlayer-Mac-x64-1.29.2.dmg",
-      "sha256": "e44ee727e491a1be3c2c9327d02ee1c744b36d65cab3cfba54e8c73beb39f019",
-      "tamano": 213306912
+      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/macos-v1.31.0/PipoMusicPlayer-Mac-x64-1.31.0.dmg",
+      "sha256": "66f91fcda687d61cf58d1f0a894976c61d2b28cf01695ef26bd119fc7ee6dc3c",
+      "tamano": 213284890
     }
   },
   "linux": {
