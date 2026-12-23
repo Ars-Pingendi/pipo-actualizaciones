@@ -1,9 +1,10 @@
 {
   "android": {
-    "version": "1.44.0",
-    "codigo": 78,
+    "version": "1.45.0",
+    "codigo": 79,
     "minimo": 0,
     "notas": [
+      "Nuevo en Pro: Jam de karaoke. En Karaoke toca «Abrir una Jam»: tus amigos entran desde su Pipo (también con Pro), piden su canción desde su teléfono y, cuando les toca, cantan con el teléfono en la mano. Cada teléfono califica a quien lo tiene y solo envía el puntaje; la voz no sale de ahí. Pueden cantar a dúo y al final hay podio para compartir en historias.",
       "Nuevo: comparte lo que escuchas en tus estados de WhatsApp. En «Reproduciendo» toca Compartir › «En mis estados» (o en el menú ⋮ de una canción, Más opciones) y Pipo crea una tarjeta con la canción y un enlace; tú eliges si muestra la carátula. En WhatsApp toca «Mi estado» y publícala. En el mismo menú puedes enviar solo el enlace de Pipo o el archivo. Es gratis.",
       "Pipo más fácil de usar: el menú ahora está abajo, con Inicio, Buscar, Tu música y Karaoke. En «Tu música» están tus listas, favoritos, canciones, álbumes, artistas, géneros y carpetas. «Buscar» reúne lo que tienes en el teléfono y lo que hay en línea, sin volver a escribir. El menú ⋮ de cada canción es más corto, los botones de «Reproduciendo» tienen su nombre y, si vacías la cola, la canción actual sigue sonando y puedes deshacerlo. Ajustes quedó en siete grupos. En los televisores las pestañas siguen arriba.",
       "Karaoke mejorado (Pro): antes de cantar aparece quién canta y qué canción, y empiezas cuando tocas «¡Estoy listo!». Mientras cantas, una línea muestra tu voz en vivo (verde cuando vas afinado, naranja cuando no) y puedes pausar sin que te baje el puntaje. Al terminar, Pipo te da consejos para mejorar y ganas insignias (Debut, Micrófono dorado, Oído fino, Récord de la casa y más). En Marcador › Cantantes ves la mejor marca, el promedio y las insignias de cada uno. Todo se queda en tu teléfono.",
@@ -46,9 +47,9 @@
       "Control por voz: toca el micrófono 🎤 arriba en la pantalla principal o en «Reproduciendo» y di «pon música de Shakira», «pon Despacito en YouTube», «siguiente», «pausa», «sube el volumen», «¿qué está sonando?», «apágate en 30 minutos» o «karaoke de…». Di «ayuda» para ver más ejemplos. Se activa con tu clave de Pipo.",
       "Nuevo WhatsApp de Pipo para pedir tu clave: +57 312 244 8912 (botón «Enviar por WhatsApp» en Activar Pipo)."
     ],
-    "apk": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/android-v1.44.0/PipoMusicPlayer-1.44.0.apk",
-    "sha256": "3fb002b7b202e503bbe1c38bfb2c8b992f495d4edcce7d612adc91be13fa295c",
-    "tamano": 6023468
+    "apk": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/android-v1.45.0/PipoMusicPlayer-1.45.0.apk",
+    "sha256": "403fd4f951bf002e9e41ffebacbfe8be696635dcddaea2726c8aef22b826ffda",
+    "tamano": 6056236
   },
   "windows": {
     "version": "1.31.0",
