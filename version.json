@@ -106,8 +106,9 @@
     "tamano": 202645522
   },
   "mac": {
-    "version": "1.31.0",
+    "version": "1.32.0",
     "notas": [
+      "Nuevo en la TV: subtítulos en los videos de YouTube. Mientras ves un video, baja con las flechas y elige «Subtítulos»: aparecen los que puso el autor y, si no hay, los automáticos en el idioma original del video. La TV recuerda el idioma que elijas. No hay que actualizar la app del televisor.",
       "Pipo más fácil de usar: el menú lateral está más ordenado y «Ajustes» siempre queda a la vista, con un índice de siete grupos. En Ajustes › Apariencia puedes agrandar el texto de toda la app. El menú de cada canción es más corto, con el resto en «Más opciones». Si vacías la cola, la canción actual sigue sonando y puedes deshacerlo.",
       "Karaoke mejorado (Pro): antes de cantar aparece quién canta y qué canción, y empiezas cuando haces clic en «¡Estoy listo!». Mientras cantas, una línea muestra tu voz en vivo (verde cuando vas afinado, naranja cuando no) y puedes pausar sin que te baje el puntaje. Al terminar, Pipo te da consejos para mejorar y ganas insignias (Debut, Micrófono dorado, Oído fino, Récord de la casa y más). En Marcador ves la mejor marca, el promedio y las insignias de cada uno. Todo se queda en tu equipo.",
       "Arreglo: al mandar una canción o un video a la TV, el teléfono o el PC deja de sonar. Antes seguían los dos a la vez y la música se oía con eco, como robótica.",
@@ -152,14 +153,14 @@
     ],
     "minimo": "0.0.0",
     "arm64": {
-      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/macos-v1.31.0/PipoMusicPlayer-Mac-arm64-1.31.0.dmg",
-      "sha256": "7d7c836835f327ca3ec76a88c9b26dfad510ac90a668a04490eb2b6339616f30",
-      "tamano": 202007972
+      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/macos-v1.32.0/PipoMusicPlayer-Mac-arm64-1.32.0.dmg",
+      "sha256": "0a566f3412d58c415201200595b94ad6e0ca00c2cb1e82d7436ffc6b6a046869",
+      "tamano": 202009370
     },
     "x64": {
-      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/macos-v1.31.0/PipoMusicPlayer-Mac-x64-1.31.0.dmg",
-      "sha256": "66f91fcda687d61cf58d1f0a894976c61d2b28cf01695ef26bd119fc7ee6dc3c",
-      "tamano": 213284890
+      "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/macos-v1.32.0/PipoMusicPlayer-Mac-x64-1.32.0.dmg",
+      "sha256": "a7c96044de6ce44c3b429af01e65bd5d2ce809988cd4673c9fe50eaf9391cdc1",
+      "tamano": 213287389
     }
   },
   "linux": {
