@@ -54,8 +54,9 @@
     "tamano": 6072620
   },
   "windows": {
-    "version": "1.31.0",
+    "version": "1.32.0",
     "notas": [
+      "Nuevo en la TV: subtítulos en los videos de YouTube. Mientras ves un video, baja con las flechas y elige «Subtítulos»: aparecen los que puso el autor y, si no hay, los automáticos en el idioma original del video. La TV recuerda el idioma que elijas. No hay que actualizar la app del televisor.",
       "Pipo más fácil de usar: el menú lateral está más ordenado y «Ajustes» siempre queda a la vista, con un índice de siete grupos. En Ajustes › Apariencia puedes agrandar el texto de toda la app. El menú de cada canción es más corto, con el resto en «Más opciones». Si vacías la cola, la canción actual sigue sonando y puedes deshacerlo.",
       "Karaoke mejorado (Pro): antes de cantar aparece quién canta y qué canción, y empiezas cuando haces clic en «¡Estoy listo!». Mientras cantas, una línea muestra tu voz en vivo (verde cuando vas afinado, naranja cuando no) y puedes pausar sin que te baje el puntaje. Al terminar, Pipo te da consejos para mejorar y ganas insignias (Debut, Micrófono dorado, Oído fino, Récord de la casa y más). En Marcador ves la mejor marca, el promedio y las insignias de cada uno. Todo se queda en tu equipo.",
       "Arreglo: al mandar una canción o un video a la TV, el teléfono o el PC deja de sonar. Antes seguían los dos a la vez y la música se oía con eco, como robótica.",
@@ -99,9 +100,9 @@
       "SoundCloud solo muestra las canciones que se pueden escuchar completas."
     ],
     "minimo": "0.0.0",
-    "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/windows-v1.31.0/PipoMusicPlayer-Setup-1.31.0.exe",
-    "sha256": "a67e53f6fe6b7dcb260030f3ead38c386c22e03adce1e137ee3dd913826f89fd",
-    "tamano": 202643971
+    "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/windows-v1.32.0/PipoMusicPlayer-Setup-1.32.0.exe",
+    "sha256": "f1d51aaca85d97964fd8512c875b5eaf6633158ede202f1f251b571b3d5f4bca",
+    "tamano": 202645522
   },
   "mac": {
     "version": "1.31.0",
