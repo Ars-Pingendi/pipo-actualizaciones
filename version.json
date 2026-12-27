@@ -55,8 +55,10 @@
     "tamano": 6072620
   },
   "windows": {
-    "version": "1.32.0",
+    "version": "1.33.0",
     "notas": [
+      "Nuevo: subtítulos en los videos, ahora también en el computador. Mientras ves un video, elige el idioma en «Subtítulos», debajo de la imagen: aparecen los que puso el autor y, si no hay, los automáticos en el idioma original. Con la tecla C los pones o los quitas. Se ven en pantalla completa y en «Otra pantalla», y Pipo recuerda tu elección.",
+      "Arreglo: los videos en línea en la TV y en el PC ya no caen a baja calidad porque Pipo los pedía antes de tiempo. Algunos tardan unos segundos más en empezar. Si YouTube frena las consultas desde tu red, Pipo te lo dice y espera un poco en vez de insistir.",
       "Nuevo en la TV: subtítulos en los videos de YouTube. Mientras ves un video, baja con las flechas y elige «Subtítulos»: aparecen los que puso el autor y, si no hay, los automáticos en el idioma original del video. La TV recuerda el idioma que elijas. No hay que actualizar la app del televisor.",
       "Pipo más fácil de usar: el menú lateral está más ordenado y «Ajustes» siempre queda a la vista, con un índice de siete grupos. En Ajustes › Apariencia puedes agrandar el texto de toda la app. El menú de cada canción es más corto, con el resto en «Más opciones». Si vacías la cola, la canción actual sigue sonando y puedes deshacerlo.",
       "Karaoke mejorado (Pro): antes de cantar aparece quién canta y qué canción, y empiezas cuando haces clic en «¡Estoy listo!». Mientras cantas, una línea muestra tu voz en vivo (verde cuando vas afinado, naranja cuando no) y puedes pausar sin que te baje el puntaje. Al terminar, Pipo te da consejos para mejorar y ganas insignias (Debut, Micrófono dorado, Oído fino, Récord de la casa y más). En Marcador ves la mejor marca, el promedio y las insignias de cada uno. Todo se queda en tu equipo.",
@@ -101,9 +103,9 @@
       "SoundCloud solo muestra las canciones que se pueden escuchar completas."
     ],
     "minimo": "0.0.0",
-    "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/windows-v1.32.0/PipoMusicPlayer-Setup-1.32.0.exe",
-    "sha256": "f1d51aaca85d97964fd8512c875b5eaf6633158ede202f1f251b571b3d5f4bca",
-    "tamano": 202645522
+    "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/windows-v1.33.0/PipoMusicPlayer-Setup-1.33.0.exe",
+    "sha256": "77262771349c8be39c6f203cf75e82328602582a47b8daa7bccbc20740f65e1d",
+    "tamano": 202647861
   },
   "mac": {
     "version": "1.33.0",
