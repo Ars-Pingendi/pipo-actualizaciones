@@ -1,9 +1,11 @@
 {
   "android": {
-    "version": "1.48.0",
-    "codigo": 83,
+    "version": "1.49.0",
+    "codigo": 86,
     "minimo": 0,
     "notas": [
+      "Nuevo: Relajación, junto a Buscar. Lluvia, agua, bosque, hogar y piano: 20 sonidos que suenan sin internet y con la pantalla apagada, con temporizador y una respiración guiada con Pipo. Gratis, un sonido de cada categoría. Con Pro, todos los demás, tus propias mezclas con el volumen de cada sonido y música tranquila en línea.",
+      "Arreglo: si YouTube frena las consultas desde tu red, Pipo te lo dice, espera unos minutos y sigue con tu música guardada, en vez de saltar de canción en canción. Si cambias a otra red, vuelve a intentarlo enseguida.",
       "Nuevo: subtítulos en los videos, ahora también en el teléfono. Mientras ves un video, toca el botón de subtítulos (junto a pantalla completa) y elige el idioma: aparecen los que puso el autor y, si no hay, los automáticos en el idioma original. Pipo recuerda tu elección y también se ven en la ventana flotante. Si instalaste Pipo en un Google TV o Android TV, llegas al botón con las flechas o con el puntero.",
       "Nuevo en la TV: subtítulos en los videos de YouTube. Mientras ves un video, baja con las flechas y elige «Subtítulos»: aparecen los que puso el autor y, si no hay, los automáticos en el idioma original del video. La TV recuerda el idioma que elijas. No hay que actualizar la app del televisor.",
       "Aleatorio y repetir, más claros: en «Reproduciendo» cada botón dice si está activado o apagado, y Repetir cambia entre «todo», «una» y apagado con cada toque. En las listas, toca otra vez «Aleatorio» para apagarlo sin cortar la canción.",
@@ -51,9 +53,9 @@
       "Control por voz: toca el micrófono 🎤 arriba en la pantalla principal o en «Reproduciendo» y di «pon música de Shakira», «pon Despacito en YouTube», «siguiente», «pausa», «sube el volumen», «¿qué está sonando?», «apágate en 30 minutos» o «karaoke de…». Di «ayuda» para ver más ejemplos. Se activa con tu clave de Pipo.",
       "Nuevo WhatsApp de Pipo para pedir tu clave: +57 312 244 8912 (botón «Enviar por WhatsApp» en Activar Pipo)."
     ],
-    "apk": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/android-v1.48.0/PipoMusicPlayer-1.48.0.apk",
-    "sha256": "2154b905a914c22f169152e89fc0212b77c127b74b64f772bd520d2cb9abe4b4",
-    "tamano": 6072620
+    "apk": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/android-v1.49.0/PipoMusicPlayer-1.49.0.apk",
+    "sha256": "87d207656a4678d8b202fb3f3b477e49b24ca92e0f2fbf02c5af8acc4ab6f074",
+    "tamano": 27720886
   },
   "windows": {
     "version": "1.33.0",
