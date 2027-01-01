@@ -59,8 +59,9 @@
     "tamano": 27932311
   },
   "windows": {
-    "version": "1.33.0",
+    "version": "1.34.0",
     "notas": [
+      "Pipo estrena logo: un cocker spaniel con audífonos sobre el botón de reproducir, en morado. Lo verás en el escritorio y en la barra de tareas. Tus canciones, tus listas y tu clave siguen igual.",
       "Nuevo: subtítulos en los videos, ahora también en el computador. Mientras ves un video, elige el idioma en «Subtítulos», debajo de la imagen: aparecen los que puso el autor y, si no hay, los automáticos en el idioma original. Con la tecla C los pones o los quitas. Se ven en pantalla completa y en «Otra pantalla», y Pipo recuerda tu elección.",
       "Arreglo: los videos en línea en la TV y en el PC ya no caen a baja calidad porque Pipo los pedía antes de tiempo. Algunos tardan unos segundos más en empezar. Si YouTube frena las consultas desde tu red, Pipo te lo dice y espera un poco en vez de insistir.",
       "Nuevo en la TV: subtítulos en los videos de YouTube. Mientras ves un video, baja con las flechas y elige «Subtítulos»: aparecen los que puso el autor y, si no hay, los automáticos en el idioma original del video. La TV recuerda el idioma que elijas. No hay que actualizar la app del televisor.",
@@ -107,9 +108,9 @@
       "SoundCloud solo muestra las canciones que se pueden escuchar completas."
     ],
     "minimo": "0.0.0",
-    "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/windows-v1.33.0/PipoMusicPlayer-Setup-1.33.0.exe",
-    "sha256": "77262771349c8be39c6f203cf75e82328602582a47b8daa7bccbc20740f65e1d",
-    "tamano": 202647861
+    "url": "https://github.com/Ars-Pingendi/pipo-actualizaciones/releases/download/windows-v1.34.0/PipoMusicPlayer-Setup-1.34.0.exe",
+    "sha256": "02aab3b732d78a1a0861b94c940e8e67cb80be83cf0f6f2c87bb7fe6c441c62c",
+    "tamano": 202512173
   },
   "mac": {
     "version": "1.33.0",
